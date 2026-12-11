@@ -37,6 +37,7 @@ function planLabel(plan, label = benefitPlans[plan]) {
 }
 
 function planBadge(benefit) {
+  if (benefit.independent_quota) return `<span class="plan-badge exclusive">${t("独立额度 · Ultra 专享", "Separate allowance · Ultra only")}</span>`;
   if (benefit.independent) return `<span class="plan-badge">${t("独立资格", "Separate eligibility")}</span>`;
   const plans = Object.keys(benefitPlans).filter(key => benefit.plan_values?.[key]);
   if (!plans.length) return `<span class="plan-badge">${t("资格待核对", "Check eligibility")}</span>`;
@@ -113,6 +114,14 @@ function renderBenefitValues(benefit, filter) {
   return `<dl class="benefit-values" aria-label="${t("按档位查看权益", "Perk allowance by plan")}">${rows.join("")}</dl>`;
 }
 
+function renderQuotaNotice(benefit) {
+  if (!benefit.independent_quota) return "";
+  const expires = /^\d{4}-\d{2}-\d{2}$/.test(benefit.expires_on || "") ? benefit.expires_on : "";
+  const ended = expires && expires < new Date().toISOString().slice(0, 10);
+  const expiry = expires
+    ? `<p><strong>${ended ? t("试点期已过", "Pilot period has passed") : t("试点到期日", "Pilot ends")}</strong> <time datetime="${escapeHtml(expires)}">${escapeHtml(expires)}</time>${benefit.expiry_note ? " · " + escapeHtml(benefit.expiry_note) : ""}</p>` : "";
+  return `<div class="quota-notice" role="note">${benefit.quota_note ? `<p>${escapeHtml(benefit.quota_note)}</p>` : ""}${expiry}</div>`;
+}
 function renderBenefitCard(benefit, profile, filter) {
   const record = profile?.benefit_status?.[benefit.id];
   const checked = formatTime(record?.checked_at);
@@ -133,6 +142,7 @@ function renderBenefitCard(benefit, profile, filter) {
       ${planBadge(benefit)}
     </div>
     ${benefit.summary ? `<p>${escapeHtml(benefit.summary)}</p>` : ""}
+    ${renderQuotaNotice(benefit)}
     ${renderBenefitValues(benefit, filter)}
     ${benefit.eligibility ? `<p class="panel-note">${escapeHtml(benefit.eligibility)}</p>` : ""}${steps}
     <div class="actions">${link}${verification}${sourceLink}${recordAction}</div>

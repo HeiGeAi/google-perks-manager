@@ -260,6 +260,8 @@ main:focus { outline: none; }
 .benefit-filters .plan-material[aria-pressed="true"] {
   border-color: var(--plan-active); box-shadow: 0 0 0 1px var(--plan-active), inset 0 1px #fff;
 }
+.quota-notice { margin: 8px 0; padding: 8px 10px; border: 1px solid #d8bc8f; border-radius: 8px; background: #fbf3e2; color: #553915; font-size: 13px; }
+.quota-notice p { margin: 2px 0; }
 .benefit-values {
   display: flex; flex-wrap: wrap; gap: 9px 14px; padding: 8px 11px; background: #f7f1e6;
   border: 1px solid var(--line); border-radius: var(--small-radius);

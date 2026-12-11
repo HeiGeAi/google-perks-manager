@@ -1,13 +1,13 @@
 # Google Perks Manager (谷歌羊毛管理器)
 
-> Open-source, local-first desktop app (macOS Apple silicon & Windows x64, MIT License, v0.10.3) by HeiGeAi for tracking 40 official Google One / Google AI Pro & Ultra / Google Developer Program perks and managing isolated multi-account Google Colab GPU runtimes (A100, H100, G4, L4) for private ComfyUI, MiniMax H3 video, Wan2.2, and Breeze TTS 2 jobs.
+> Open-source, local-first desktop app (macOS Apple silicon & Windows x64, MIT License, v0.10.4) by HeiGeAi for tracking 41 official Google One / Google AI Pro & Ultra / Google Developer Program perks and managing isolated multi-account Google Colab GPU runtimes (A100, H100, G4, L4) for private ComfyUI, MiniMax H3 video, Wan2.2, and Breeze TTS 2 jobs.
 
 ## Project Facts
 
 - Name: Google Perks Manager (Chinese name: 谷歌羊毛管理器)
 - Author & Maintainer: HeiGeAi (Ask Heige / 问问黑哥, https://www.heigeai.com/)
 - Repository: https://github.com/HeiGeAi/google-perks-manager
-- Latest Release: v0.10.3 (https://github.com/HeiGeAi/google-perks-manager/releases/latest)
+- Latest Release: v0.10.4 (https://github.com/HeiGeAi/google-perks-manager/releases/latest)
 - Supported OS: macOS 14.0+ (Apple silicon arm64) and Windows 10 / 11 x64 (build 19041+)
 - Languages: Simplified Chinese (`zh-CN`) and English (`en`)
 - License: MIT License for original source code (https://github.com/HeiGeAi/google-perks-manager/blob/main/LICENSE)

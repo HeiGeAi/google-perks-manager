@@ -38,9 +38,11 @@
   "antigravity": {
     "title": "Antigravity",
     "summary": "Antigravity agent limits increase with the plan tier. The multipliers apply to Google's published baseline Gemini allowance.",
-    "eligibility": "Antigravity shows model limits and refresh windows for the signed-in account. Third-party models have their own limits.",
+    "eligibility": "Antigravity shows model limits and refresh windows for the signed-in account. Third-party models have their own limits. The third-party coding tool channel (Pi and others) does not draw on this allowance.",
     "action_label": "Open Antigravity",
-    "plan_values": {"pro": "Pro baseline"},
+    "plan_values": {
+      "pro": "Pro baseline"
+    },
     "steps": [
       "Sign in to Antigravity with the subscription account.",
       "Check available models and limits in Antigravity, and any extra AI credits in Google One."
@@ -51,7 +53,32 @@
     "summary": "Ultra personal plans include access to Gemini 4 Carbon in Antigravity.",
     "eligibility": "Check available models and baseline usage in the signed-in Antigravity account.",
     "action_label": "Open Antigravity",
-    "plan_values": {"ultra-5x": "Included", "ultra-20x": "Included"}
+    "plan_values": {
+      "ultra-5x": "Included",
+      "ultra-20x": "Included"
+    }
+  },
+  "third-party-agents": {
+    "title": "Ultra third-party coding tool allowance (pilot)",
+    "summary": "Sign in with Google AI Ultra inside 7 third-party coding tools: Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi, to use Gemini models. It is a separate monthly pool shared by all models and tools.",
+    "eligibility": "Individual Ultra (5x and 20x) subscribers and family group managers on a personal @gmail.com account only. Pro, Plus, family members, Workspace, Education and Ultra for Business are not eligible. Google has not published the monthly allowance; it only calls it a small monthly bucket (Logan Kilpatrick). One community report on Ultra 5x measured roughly 100 USD equivalent, used up in hours by heavy reasoning models with poor cache hits (unconfirmed, for reference only). There is no usage meter yet; you find the limit when a 429 appears.",
+    "action_label": "Read the official notice",
+    "steps": [
+      "Confirm the account: a personal @gmail.com account with an Ultra subscription, or the family group manager. Pro and family members do not get this channel.",
+      "Open the model provider settings of the tool (for example Pi, Hermes Agent or OpenCode), choose the Google AI Ultra plan and sign in with that account.",
+      "Models: Gemini 4 Neon, Carbon, Hydrogen and Gemini 3.5 Flash-Lite. All models and tools share one monthly pool.",
+      "When the pool runs out, switch to a Gemini API key or use the monthly API credit included with Ultra. The pilot ends on 2027-01-09, after which you also need an API key unless Google extends it.",
+      "Risk: use the official sign-in only. Reusing an Antigravity login or connecting tools through unofficial plugins violates the Antigravity terms of service and may permanently remove your access. The grant covers inference only and does not read Gmail, Drive, Chat, Gemini app conversations, Cloud Billing or API keys.",
+      "Data terms (Google's own guide): requests on this channel fall under the Gemini API free-tier (unpaid services) terms, so prompts, code and replies may be logged and used to improve and train Google models. Use a paid Gemini API key for commercial or sensitive code. Unverified (single media source): the login may need /login again every 7 days and is bound to the machine. The channel does not support Google Search grounding, Deep Research, File Search, image generation or text-to-speech; these return 400, 403 or a zero-quota 429."
+    ],
+    "comparison": "Third-party coding tool allowance (pilot)",
+    "plan_values": {
+      "pro": "Not available",
+      "ultra-5x": "Separate monthly pool",
+      "ultra-20x": "Separate monthly pool"
+    },
+    "quota_note": "A separate monthly allowance. Google says it has no effect on existing Antigravity, Gemini app or Google AI Studio allowances.",
+    "expiry_note": "A 30-day pilot ending 2027-01-09, possibly extended. Afterwards use a Gemini API key or the API credit included with Ultra."
   },
   "flow": {
     "title": "Google Flow video credits",
@@ -70,7 +97,9 @@
     "summary": "Ultra 20x can generate video at low priority for selected models and resolutions.",
     "eligibility": "Zero-credit generation depends on the model, resolution, and account eligibility. Check the credit cost in Flow before submitting.",
     "action_label": "Open Flow",
-    "plan_values": {"ultra-20x": "0 credits on eligible modes"}
+    "plan_values": {
+      "ultra-20x": "0 credits on eligible modes"
+    }
   },
   "flow-4k-upscaling": {
     "title": "4K upscaling in Flow",
@@ -104,7 +133,9 @@
     "eligibility": "Google AI Pro includes 5 TB or 10 TB depending on the plan. Check your total on the Google One storage page.",
     "action_label": "View storage",
     "comparison": "Google One storage",
-    "plan_values": {"pro": "5 or 10"},
+    "plan_values": {
+      "pro": "5 or 10"
+    },
     "steps": [
       "Verify the account in Google One, then check its total and used storage.",
       "Open the storage manager in Google One. On a supported mobile device, you can set up device backup through Google One."
@@ -113,7 +144,7 @@
   "gemini": {
     "title": "Gemini",
     "summary": "Ultra increases Gemini usage allowances and gives access to more models than Pro.",
-    "eligibility": "Usage multipliers use Pro as the baseline. Check the signed-in account for model, feature, and regional limits.",
+    "eligibility": "Usage multipliers use Pro as the baseline. Check the signed-in account for model, feature, and regional limits. Does not share allowance with the Ultra third-party coding tool channel.",
     "action_label": "Open Gemini",
     "plan_values": {
       "pro": "Pro baseline"
@@ -163,7 +194,11 @@
     "summary": "Manage family members and available sharing options in Google One.",
     "eligibility": "Sharing rules vary by product. Verify any plan manager requirements for Colab and Google Cloud credits.",
     "action_label": "Manage family sharing",
-    "plan_values": {"pro": "Share with up to 5 people", "ultra-5x": "Share with up to 5 people", "ultra-20x": "Share with up to 5 people"},
+    "plan_values": {
+      "pro": "Share with up to 5 people",
+      "ultra-5x": "Share with up to 5 people",
+      "ultra-20x": "Share with up to 5 people"
+    },
     "steps": [
       "Open Google One settings with the plan manager account and view family sharing.",
       "Check family group members and review the sharing rules on each benefits card."
@@ -183,7 +218,11 @@
     "summary": "Eligible Pro and Ultra accounts can activate Google Health Premium.",
     "eligibility": "The official benefits page lists account, region, and device requirements, such as a Pixel Watch or Fitbit.",
     "action_label": "Redeem on Google",
-    "plan_values": {"pro": "Premium membership", "ultra-5x": "Premium membership", "ultra-20x": "Premium membership"},
+    "plan_values": {
+      "pro": "Premium membership",
+      "ultra-5x": "Premium membership",
+      "ultra-20x": "Premium membership"
+    },
     "steps": [
       "Find Google Health Premium in Google One benefits and verify the account and device before completing activation."
     ]
@@ -191,7 +230,7 @@
   "ai-studio": {
     "title": "Google AI Studio web allowances",
     "summary": "Get more usage in the AI Studio web app for models, prototyping and image generation.",
-    "eligibility": "Requires an eligible region and age 18+. Gemini API usage follows the selected project's billing settings.",
+    "eligibility": "Requires an eligible region and age 18+. Gemini API usage follows the selected project's billing settings. Does not share allowance with the Ultra third-party coding tool channel. Google only says neither is affected by the new channel and does not say whether AI Studio web and Gemini app allowances are independent of each other.",
     "action_label": "Open AI Studio",
     "steps": [
       "Open AI Studio with the subscribed account to check its model picker and allowance."

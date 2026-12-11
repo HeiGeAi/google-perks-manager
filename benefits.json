@@ -150,7 +150,7 @@
     "title": "Antigravity",
     "provider": "Google Antigravity",
     "summary": "Antigravity 智能代理可用额度随档位增加。倍数适用于 Google 公布的 Gemini 基础用量。",
-    "eligibility": "模型耗用与刷新窗口按账号显示，第三方模型额度另按官方规则计算。",
+    "eligibility": "模型耗用与刷新窗口按账号显示，第三方模型额度另按官方规则计算。 第三方编码工具通道（Pi 等）的额度与此项互不占用。",
     "action_label": "打开 Antigravity",
     "claim_url": "https://antigravity.google/",
     "verification_url": "https://one.google.com/ai/credits",
@@ -180,6 +180,36 @@
       "ultra-5x": "可使用",
       "ultra-20x": "可使用"
     }
+  },
+  {
+    "id": "third-party-agents",
+    "title": "Ultra 第三方编码工具额度（试点）",
+    "provider": "Google AI Ultra",
+    "summary": "在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode、Pi 这 7 个第三方编码工具里，用 Google AI Ultra 登录即可调用 Gemini 模型。额度是单独的月度池，所有模型和工具共用。",
+    "eligibility": "仅个人 Ultra（5x 与 20x）订阅者和家庭组管理员，且为个人 @gmail.com 账号。Pro、Plus、家庭组成员、Workspace、教育、Ultra for Business 不可用。月度额度具体数字 Google 未公布，官方只称是“小额度月度池”（Logan Kilpatrick）。社区单人实测：Ultra 5x 约折合 100 美元，重推理模型几小时可耗尽，缓存命中差（未经证实，仅供参考）。通道暂无用量仪表，见底时会返回 429。",
+    "action_label": "查看官方说明",
+    "claim_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "verification_url": "https://one.google.com/ai/credits",
+    "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "checked_on": "2026-12-10",
+    "steps": [
+      "确认账号：个人 Ultra 订阅的 @gmail.com 账号，或家庭组管理员。Pro 与家庭组成员无此通道。",
+      "打开第三方工具（如 Pi、Hermes Agent、OpenCode）的模型提供方设置，选择 Google AI Ultra plan 并用该账号登录授权。",
+      "可用模型：Gemini 4 Neon、Carbon、Hydrogen 与 Gemini 3.5 Flash-Lite，所有模型和工具共用同一个月度池。",
+      "额度用完后可改接 Gemini API key，或使用 Ultra 每月包含的 API 赠金。试点到 2027-01-09 结束，到期后同样需要改用 API key，除非 Google 延期。",
+      "风险提示：只能走官方登录。复用 Antigravity 登录态或用非官方插件接第三方工具，违反 Antigravity 服务条款，可能永久失去该功能。这条授权仅含推理权限，不读取 Gmail、Drive、Chat、Gemini 应用对话、Cloud Billing 与 API key。",
+      "数据条款（官方指南原文）：这条通道的请求适用 Gemini API 免费服务条款，提示词、代码和模型回复可能被 Google 记录并用于改进与训练模型。商业或敏感代码请改用付费 Gemini API key。。待核实（目前仅单一媒体来源）：登录态每 7 天需重新 /login、绑定本机。另外该通道不支持联网搜索、Deep Research、File Search、生图和语音合成，触发会返回 400、403 或零额度 429。"
+    ],
+    "comparison": "第三方编码工具额度（试点）",
+    "plan_values": {
+      "pro": "不可用",
+      "ultra-5x": "独立月度额度",
+      "ultra-20x": "独立月度额度"
+    },
+    "independent_quota": true,
+    "expires_on": "2027-01-09",
+    "quota_note": "单独月度额度，对 Antigravity、Gemini 应用、Google AI Studio 现有额度无影响。",
+    "expiry_note": "试点期 30 天，到 2027-01-09 结束，可能延期。到期后需改接 Gemini API key 或使用 Ultra 附带的 API 赠金。"
   },
   {
     "id": "flow",
@@ -289,7 +319,7 @@
     "title": "Gemini",
     "provider": "Google Gemini",
     "summary": "相比 Google AI Pro，Ultra 提高 Gemini 用量，并提供更多模型权限。",
-    "eligibility": "相对用量以 Pro 为基准，模型、功能和地区的限制见当前账号。",
+    "eligibility": "相对用量以 Pro 为基准，模型、功能和地区的限制见当前账号。 与 Ultra 第三方编码工具通道的额度互不占用。",
     "action_label": "打开 Gemini",
     "claim_url": "https://gemini.google.com/",
     "verification_url": "https://one.google.com/benefits",
@@ -452,7 +482,7 @@
     "title": "Google AI Studio 网页额度",
     "provider": "Google AI Studio",
     "summary": "在 AI Studio 使用更高的网页版模型、应用原型和图片生成额度。",
-    "eligibility": "限支持地区及年满 18 岁的账号。Gemini API 用量按所选项目的计费设置结算。",
+    "eligibility": "限支持地区及年满 18 岁的账号。Gemini API 用量按所选项目的计费设置结算。 与 Ultra 第三方编码工具通道的额度互不占用。官方只说二者不受新通道影响，AI Studio 网页额度与 Gemini 应用额度之间是否彼此独立，Google 未说明。",
     "action_label": "打开 AI Studio",
     "claim_url": "https://aistudio.google.com/",
     "verification_url": "https://one.google.com/benefits",
