@@ -562,3 +562,14 @@ dialog:has(.launch-purpose) .dialog-context { grid-template-columns: auto minmax
   .community-options { grid-template-columns: minmax(0, 1fr); }
   .community-option + .community-option { border: 0; border-top: 1px solid var(--line); padding: 17px 0 0; }
 }
+
+.whats-new { border-color: #d8bc8f; background: linear-gradient(180deg, #fbf3e2, #fffaf0); }
+.whats-new-item { padding: 4px 24px 12px; }
+.whats-new-item h3 { margin: 6px 0; font-size: 18px; color: var(--deep); }
+.whats-new-item p { margin: 4px 0; line-height: 1.55; }
+.whats-new-date { font-size: 12px; color: var(--muted); }
+.pools-label { margin: 0; padding: 0 24px; font-size: 12px; color: var(--muted); }
+.quota-pools { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 16px; padding: 0 24px; list-style: none; }
+.quota-pools li { padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; background: #fff; font-size: 13px; }
+.quota-pools li.pool-new { border-color: #c79a4b; background: #fbe9c4; font-weight: 670; }
+.plan-comparison tr.row-new th, .plan-comparison tr.row-new td { background: #fff6df; }

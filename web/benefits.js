@@ -58,15 +58,46 @@ function planValue(value, unit) {
   return '<strong>' + escapeHtml(value) + '</strong>' + (unit ? '<wbr><small>' + escapeHtml(unit) + '</small>' : '');
 }
 
+const RECENT_DAYS = 45;
+function isRecent(item) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(item.new_on || "")) return false;
+  const age = (Date.now() - Date.parse(item.new_on + "T00:00:00Z")) / 86400000;
+  const ended = /^\d{4}-\d{2}-\d{2}$/.test(item.expires_on || "") && item.expires_on < new Date().toISOString().slice(0, 10);
+  return age >= -1 && age <= RECENT_DAYS && !ended;
+}
+
+function renderWhatsNew(catalog) {
+  const fresh = catalog.filter(isRecent);
+  if (!fresh.length) return "";
+  const pools = catalog.filter(item => item.comparison && item.table_rank && item.table_rank <= 4)
+    .sort((a, b) => a.table_rank - b.table_rank);
+  const chips = pools.map(item => '<li' + (isRecent(item) ? ' class="pool-new"' : '') + '>' + escapeHtml(item.comparison) + '</li>').join("");
+  const cards = fresh.map(item => `<article class="whats-new-item">
+      <p class="whats-new-date"><span class="plan-badge exclusive">${t("新增", "New")}</span> <time datetime="${escapeHtml(item.new_on)}">${escapeHtml(item.new_on)}</time></p>
+      <h3>${escapeHtml(item.new_headline || item.title)}</h3>
+      <p>${escapeHtml(item.new_summary || item.summary)}</p>
+      <a class="text compact" href="#benefit-${escapeHtml(item.id)}">${t("查看步骤与风险提示", "See steps and risks")}</a>
+    </article>`).join("");
+  return `<section class="panel whats-new" aria-labelledby="whats-new-title">
+    <header class="panel-header"><h2 id="whats-new-title">${t("最近更新", "What's new")}</h2></header>
+    ${cards}
+    ${chips ? `<p class="pools-label">${t("你的 Ultra 现在有这几处互不占用的额度池", "Allowance pools that do not draw on each other")}</p><ul class="quota-pools">${chips}</ul>` : ""}
+  </section>`;
+}
+
 function renderPlanComparison(catalog, filter) {
-  const compared = catalog.filter(item => item.comparison && item.plan_values);
+  const compared = catalog.filter(item => item.comparison && item.plan_values)
+    .sort((a, b) => (a.table_rank ?? 100) - (b.table_rank ?? 100));
   if (!compared.length) return "";
-  const lastChecked = compared.map(item => item.checked_on).filter(Boolean).sort()[0];
+  const dates = compared.map(item => item.checked_on).filter(Boolean).sort();
+  const lastChecked = dates[0];
+  const latestUpdate = dates[dates.length - 1];
   const helpLanguage = t("zh-Hans", "en");
   const headers = Object.keys(benefitPlans).map(key =>
     '<th scope="col"' + (key === filter ? ' class="current-plan"' : '') + '>' + planLabel(key) + '</th>'
   ).join("");
-  const rows = compared.map(item => '<tr><th scope="row">' + escapeHtml(item.comparison) + '</th>' +
+  const rows = compared.map(item => '<tr' + (isRecent(item) ? ' class="row-new"' : '') + '><th scope="row">' + escapeHtml(item.comparison) +
+    (isRecent(item) ? ' <span class="plan-badge exclusive">' + t("新", "New") + '</span>' : '') + '</th>' +
     Object.keys(benefitPlans).map(key => '<td' + (key === filter ? ' class="current-plan"' : '') + '>' +
       planValue(item.plan_values[key], item.plan_unit) + '</td>').join("") + '</tr>').join("");
   return `<section class="panel plan-reference" aria-labelledby="plan-reference-title">
@@ -90,7 +121,7 @@ function renderPlanComparison(catalog, filter) {
       <thead><tr><th scope="col">${t("权益项目", "Perk")}</th>${headers}</tr></thead>
       <tbody>${rows}</tbody>
     </table>
-    <p class="plan-reference-note">${t("地区、订阅状态和实际额度以 Google 账号显示为准。", "Check your Google account for regional availability, subscription eligibility and actual allowances.")}${lastChecked ? ` ${t("核对日期", "Checked")} <time datetime="${escapeHtml(lastChecked)}">${escapeHtml(lastChecked)}</time>` : ""}</p>
+    <p class="plan-reference-note">${t("地区、订阅状态和实际额度以 Google 账号显示为准。", "Check your Google account for regional availability, subscription eligibility and actual allowances.")}${lastChecked ? ` ${t("核对日期", "Checked")} <time datetime="${escapeHtml(lastChecked)}">${escapeHtml(lastChecked)}</time>${latestUpdate && latestUpdate !== lastChecked ? ` · ${t("最近更新", "Latest update")} <time datetime="${escapeHtml(latestUpdate)}">${escapeHtml(latestUpdate)}</time>` : ""}` : ""}</p>
   </section>`;
 }
 function renderBenefitValues(benefit, filter) {
@@ -166,6 +197,7 @@ function renderBenefits(profile) {
   const context = profile ? `<div class="panel summary-top">${identity(profile)}<p class="panel-note">${t("前往 Google 后，请核对页面使用的邮箱。", "Verify the email address when you open a Google page.")}</p></div>` : "";
   return `<div class="layout-stack">
     ${context}
+    ${renderWhatsNew(catalog)}
     ${renderPlanComparison(catalog, filter)}
     <section aria-labelledby="benefits-list-title" class="benefits-catalog">
       <header class="benefit-toolbar">

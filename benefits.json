@@ -164,7 +164,9 @@
       "pro": "Pro 基础额度",
       "ultra-5x": "5× Pro",
       "ultra-20x": "20× Pro"
-    }
+    },
+    "comparison": "Antigravity 智能代理额度",
+    "table_rank": 2
   },
   {
     "id": "antigravity-carbon",
@@ -209,7 +211,11 @@
     "independent_quota": true,
     "expires_on": "2027-01-09",
     "quota_note": "单独月度额度，对 Antigravity、Gemini 应用、Google AI Studio 现有额度无影响。",
-    "expiry_note": "试点期 30 天，到 2027-01-09 结束，可能延期。到期后需改接 Gemini API key 或使用 Ultra 附带的 API 赠金。"
+    "expiry_note": "试点期 30 天，到 2027-01-09 结束，可能延期。到期后需改接 Gemini API key 或使用 Ultra 附带的 API 赠金。",
+    "new_on": "2026-12-10",
+    "table_rank": 1,
+    "new_headline": "新增：Pi 等 7 个工具的 Ultra 独立额度",
+    "new_summary": "在 Pi、Hermes Agent、OpenCode、Amp、omp、OpenClaw、fx 里用 Google AI Ultra 登录，拿到单独的月度额度，官方确认不占用 Antigravity、Gemini 应用和 AI Studio 的额度。仅个人 Ultra 5x 与 20x，试点到 2027-01-09。"
   },
   {
     "id": "flow",
@@ -333,7 +339,9 @@
       "pro": "Pro 基础额度",
       "ultra-5x": "5× Pro",
       "ultra-20x": "20× Pro"
-    }
+    },
+    "comparison": "Gemini 应用额度",
+    "table_rank": 3
   },
   {
     "id": "gemini-tasks",
@@ -495,7 +503,9 @@
       "pro": "扩展额度",
       "ultra-5x": "更高额度",
       "ultra-20x": "最高额度"
-    }
+    },
+    "comparison": "AI Studio 网页额度",
+    "table_rank": 4
   },
   {
     "id": "search-ai-mode",

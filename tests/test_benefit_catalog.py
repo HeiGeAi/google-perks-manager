@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = ("id", "title", "provider", "summary", "eligibility", "action_label", "claim_url",
             "verification_url", "source_url", "checked_on", "steps")
 TRANSLATED = {"title", "summary", "eligibility", "action_label", "comparison", "steps",
-              "plan_unit", "plan_values", "quota_note", "expiry_note"}
+              "plan_unit", "plan_values", "quota_note", "expiry_note", "new_headline", "new_summary"}
 
 
 class BenefitCatalogTests(unittest.TestCase):
@@ -51,6 +51,17 @@ class BenefitCatalogTests(unittest.TestCase):
             self.assertIn("第三方编码工具通道", self.by_id[key]["eligibility"], key)
             self.assertIn("third-party coding tool channel", self.english[key]["eligibility"], key)
         self.assertNotIn("全部互相独立", json.dumps(self.catalog, ensure_ascii=False))
+
+    def test_top_table_leads_with_the_four_allowance_pools(self):
+        ranked = sorted((x for x in self.catalog if x.get("table_rank")), key=lambda x: x["table_rank"])
+        self.assertEqual([x["id"] for x in ranked[:4]], ["third-party-agents", "antigravity", "gemini", "ai-studio"])
+        for row in ranked:
+            self.assertTrue(row["comparison"] and row["plan_values"], row["id"])
+            self.assertTrue(self.english[row["id"]]["comparison"], row["id"])
+        new = self.by_id["third-party-agents"]
+        self.assertEqual(new["new_on"], "2026-12-10")
+        for name in ("new_headline", "new_summary"):
+            self.assertTrue(new[name] and self.english["third-party-agents"][name], name)
 
 
 if __name__ == "__main__":

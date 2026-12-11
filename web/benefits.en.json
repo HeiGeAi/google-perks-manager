@@ -46,7 +46,8 @@
     "steps": [
       "Sign in to Antigravity with the subscription account.",
       "Check available models and limits in Antigravity, and any extra AI credits in Google One."
-    ]
+    ],
+    "comparison": "Antigravity agent allowance"
   },
   "antigravity-carbon": {
     "title": "Gemini 4 Carbon in Antigravity",
@@ -78,7 +79,9 @@
       "ultra-20x": "Separate monthly pool"
     },
     "quota_note": "A separate monthly allowance. Google says it has no effect on existing Antigravity, Gemini app or Google AI Studio allowances.",
-    "expiry_note": "A 30-day pilot ending 2027-01-09, possibly extended. Afterwards use a Gemini API key or the API credit included with Ultra."
+    "expiry_note": "A 30-day pilot ending 2027-01-09, possibly extended. Afterwards use a Gemini API key or the API credit included with Ultra.",
+    "new_headline": "New: separate Ultra allowance in Pi and 6 more tools",
+    "new_summary": "Sign in with Google AI Ultra inside Pi, Hermes Agent, OpenCode, Amp, omp, OpenClaw or fx to get a separate monthly allowance. Google confirms it does not use your Antigravity, Gemini app or AI Studio allowances. Individual Ultra 5x and 20x only; pilot ends 2027-01-09."
   },
   "flow": {
     "title": "Google Flow video credits",
@@ -152,7 +155,8 @@
     "steps": [
       "Switch to the subscription account and check the models and features available in Gemini.",
       "In Gemini, check your account for Deep Research, Gemini Live, video and music generation, and available models and limits. Daily Brief is currently US only."
-    ]
+    ],
+    "comparison": "Gemini app allowance"
   },
   "notebook": {
     "title": "Gemini Notebook",
@@ -239,7 +243,8 @@
       "pro": "Expanded",
       "ultra-5x": "Higher",
       "ultra-20x": "Highest"
-    }
+    },
+    "comparison": "AI Studio web allowance"
   },
   "search-ai-mode": {
     "title": "AI Mode in Google Search",

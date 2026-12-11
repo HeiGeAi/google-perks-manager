@@ -1,13 +1,13 @@
 # Google Perks Manager | 谷歌羊毛管理器
 
-[![Release](https://img.shields.io/badge/release-v0.10.4-2563eb.svg)](https://github.com/HeiGeAi/google-perks-manager/releases/latest)
+[![Release](https://img.shields.io/badge/release-v0.10.5-2563eb.svg)](https://github.com/HeiGeAi/google-perks-manager/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-macOS%2014%2B%20%7C%20Windows%2010%2F11-0f172a.svg)](#installation-and-updates)
 [![License](https://img.shields.io/badge/license-MIT-16a34a.svg)](LICENSE)
 [![Agent CLI](https://img.shields.io/badge/agent-CLI%20ready-d97706.svg)](#connect-an-ai-agent)
 
 [简体中文](README.md) · [Latest Releases](https://github.com/HeiGeAi/google-perks-manager/releases/latest) · [40 Official Perks Reference](#40-official-google-perks-reference) · [Installation](#installation-and-updates) · [Live Tests & Screenshots](#live-tests-and-screenshots) · [FAQ](#frequently-asked-questions-faq) · [llms.txt](llms.txt)
 
-**Google Perks Manager (谷歌羊毛管理器)** is an open-source, local-first desktop app by [HeiGeAi](https://github.com/HeiGeAi) for macOS (Apple silicon) and Windows x64, licensed under MIT (latest release v0.10.4).
+**Google Perks Manager (谷歌羊毛管理器)** is an open-source, local-first desktop app by [HeiGeAi](https://github.com/HeiGeAi) for macOS (Apple silicon) and Windows x64, licensed under MIT (latest release v0.10.5).
 Built for developers, AI media creators, and multi-account users subscribed to Google One (Google AI Pro, Ultra 5x, Ultra 20x), student offers, or the Google Developer Program.
 It catalogs 41 official Google benefits with direct claim and verification links (including up to $100/month in Google Cloud credits, up to 2,000 Colab compute units, Gemini and Antigravity higher quotas, Flow video credits, and YouTube memberships) while isolating per-account Colab GPUs (A100, H100, G4, L4) for one-click private ComfyUI, MiniMax H3 video, and Breeze TTS 2 voiceover workflows.
 
@@ -18,7 +18,7 @@ It catalogs 41 official Google benefits with direct claim and verification links
 | Project Name | Google Perks Manager (`谷歌羊毛管理器`) |
 | Repository | [HeiGeAi/google-perks-manager](https://github.com/HeiGeAi/google-perks-manager) |
 | Author & Maintainer | [HeiGeAi](https://github.com/HeiGeAi) (Ask Heige, [heigeai.com](https://www.heigeai.com/)) |
-| Latest Version | `v0.10.4` ([Download from GitHub Releases](https://github.com/HeiGeAi/google-perks-manager/releases/latest)) |
+| Latest Version | `v0.10.5` ([Download from GitHub Releases](https://github.com/HeiGeAi/google-perks-manager/releases/latest)) |
 | Supported Platforms | macOS 14.0 or newer (Apple silicon arm64), Windows 10 / 11 x64 (build 19041 or later) |
 | UI Languages | English, Simplified Chinese (follows system language by default) |
 | License | Original app source under [MIT License](LICENSE) (third-party dependencies and model weights retain their own licenses) |
@@ -229,7 +229,7 @@ python -B -m unittest discover -s tests
 Maintainers package signed cross-platform release manifests using Python 3.11+, OpenSSL 3, and a local Ed25519 private key stored outside the repository (`macos/UpdatePublicKey.txt` is embedded for client verification):
 
 ```bash
-python3 scripts/prepare_release.py --output dist/release-v0.10.4 \
+python3 scripts/prepare_release.py --output dist/release-v0.10.5 \
   --windows-installer dist/GooglePerksManager-Windows-x64-Setup.exe \
   --openssl "$(brew --prefix openssl@3)/bin/openssl" \
   --signing-key "/absolute/path/to/release-ed25519.pem"

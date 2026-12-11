@@ -1,13 +1,13 @@
 # 谷歌羊毛管理器 | Google Perks Manager
 
-[![Release](https://img.shields.io/badge/release-v0.10.4-2563eb.svg)](https://github.com/HeiGeAi/google-perks-manager/releases/latest)
+[![Release](https://img.shields.io/badge/release-v0.10.5-2563eb.svg)](https://github.com/HeiGeAi/google-perks-manager/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-macOS%2014%2B%20%7C%20Windows%2010%2F11-0f172a.svg)](#安装与更新)
 [![License](https://img.shields.io/badge/license-MIT-16a34a.svg)](LICENSE)
 [![Agent CLI](https://img.shields.io/badge/agent-CLI%20ready-d97706.svg)](#一键接入-ai-agent)
 
 [English](README.en.md) · [下载最新版 Releases](https://github.com/HeiGeAi/google-perks-manager/releases/latest) · [41 项官方权益速查](#内置-40-项-google-官方权益速查) · [安装与更新](#安装与更新) · [真机实测与演示](#真机界面与实测演示) · [常见问题 FAQ](#常见问题-faq) · [llms.txt](llms.txt)
 
-**谷歌羊毛管理器（Google Perks Manager）** 是由 [HeiGeAi](https://github.com/HeiGeAi) 开源的本地跨平台桌面应用（支持 macOS Apple 芯片与 Windows x64，MIT 许可证，当前版本 v0.10.4）。
+**谷歌羊毛管理器（Google Perks Manager）** 是由 [HeiGeAi](https://github.com/HeiGeAi) 开源的本地跨平台桌面应用（支持 macOS Apple 芯片与 Windows x64，MIT 许可证，当前版本 v0.10.5）。
 面向订阅了 Google One（Google AI Pro、Ultra 5x、Ultra 20x）、符合学生优惠或加入 Google Developer Program 的开发者、AI 创作者与多账号用户。
 内置 41 项 Google 官方权益额度表与直达核验入口（覆盖月度最高 100 美元 Google Cloud 抵用金、最高 2,000 CU Colab 算力、Gemini 与 Antigravity 高级额度、Flow 视频积分、YouTube 会员等），并支持按账号隔离管理 Colab GPU（A100 / H100 / G4 / L4）一键部署私有 ComfyUI、MiniMax H3 视频与 Breeze TTS 2 配音。
 
@@ -18,7 +18,7 @@
 | 项目名称 | 谷歌羊毛管理器（Google Perks Manager） |
 | 代码仓库 | [HeiGeAi/google-perks-manager](https://github.com/HeiGeAi/google-perks-manager) |
 | 作者与维护方 | [HeiGeAi](https://github.com/HeiGeAi)（问问黑哥，[heigeai.com](https://www.heigeai.com/)） |
-| 当前版本 | `v0.10.4`（[查看最新发行包](https://github.com/HeiGeAi/google-perks-manager/releases/latest)） |
+| 当前版本 | `v0.10.5`（[查看最新发行包](https://github.com/HeiGeAi/google-perks-manager/releases/latest)） |
 | 支持平台 | macOS 14.0 及以上（Apple 芯片 arm64）、Windows 10 / 11 x64（内部版本 19041 及以上） |
 | 界面语言 | 简体中文、English（默认跟随系统语言） |
 | 开源许可证 | 原创应用源码采用 [MIT 许可证](LICENSE)（第三方依赖与开源模型权重适用各自许可） |
@@ -229,7 +229,7 @@ python -B -m unittest discover -s tests
 维护者发版时，可下载通过安装验收的 Windows 安装器，配合 Python 3.11+、OpenSSL 3 和位于源码树外的本机 Ed25519 私钥生成跨平台签名清单（仓库内的 `macos/UpdatePublicKey.txt` 供客户端校验更新）：
 
 ```bash
-python3 scripts/prepare_release.py --output dist/release-v0.10.4 \
+python3 scripts/prepare_release.py --output dist/release-v0.10.5 \
   --windows-installer dist/GooglePerksManager-Windows-x64-Setup.exe \
   --openssl "$(brew --prefix openssl@3)/bin/openssl" \
   --signing-key "/absolute/path/to/release-ed25519.pem"

@@ -83,7 +83,7 @@ def benefit_cards(manager, plan, account, benefit_id=None, *, language=None):
         translated_fields = {
             name: value for name, value in patch.items()
             if name in {"title", "summary", "eligibility", "action_label", "comparison", "steps", "plan_unit",
-                        "quota_note", "expiry_note"}
+                        "quota_note", "expiry_note", "new_headline", "new_summary"}
         }
         translated_values = patch.get("plan_values", {})
         if not isinstance(translated_values, dict):
