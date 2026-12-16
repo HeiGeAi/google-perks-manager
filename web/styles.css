@@ -514,15 +514,14 @@ dialog:has(.launch-purpose) .dialog-context { grid-template-columns: auto minmax
   background: linear-gradient(136deg, #fffdf8 37%, #f7efdf);
 }
 .community-card h2 { margin-bottom: 13px; }
-.community-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px; }
-.community-option { display: grid; align-content: start; justify-items: start; gap: 8px; min-width: 0; }
-.community-option + .community-option { border-left: 1px solid var(--line); padding-left: 17px; }
-.community-option h3 { font-size: 14px; font-weight: 690; }
+.community-body { display: grid; grid-template-columns: 184px minmax(0, 1fr); align-items: center; gap: 20px; }
+.community-copy { display: grid; align-content: start; justify-items: start; gap: 10px; min-width: 0; }
+.community-copy h3 { font-size: 15px; font-weight: 690; }
 .community-card p strong, .qr-dialog strong { color: var(--ink); white-space: nowrap; }
 .community-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
 .copy-status { color: var(--deep); font-size: 12px; }
 .community-qr-button {
-  display: block; width: min(100%, 194px);
+  display: block; width: 100%; max-width: 184px;
   padding: 0; border-radius: 13px; overflow: hidden; border: 1px solid var(--line);
   background: white; cursor: zoom-in; box-shadow: 0 4px 14px #745c3311;
 }
@@ -559,8 +558,7 @@ dialog:has(.launch-purpose) .dialog-context { grid-template-columns: auto minmax
   .agent-panel textarea { width: calc(100% - 32px); margin-inline: 16px; }
   .agent-panel .copy-status { margin-inline: 16px; }
   .community-card { padding: 17px 16px; }
-  .community-options { grid-template-columns: minmax(0, 1fr); }
-  .community-option + .community-option { border: 0; border-top: 1px solid var(--line); padding: 17px 0 0; }
+  .community-body { grid-template-columns: minmax(0, 1fr); }
 }
 
 .whats-new { border-color: #d8bc8f; background: linear-gradient(180deg, #fbf3e2, #fffaf0); }

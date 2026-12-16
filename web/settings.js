@@ -1,6 +1,6 @@
 "use strict";
 
-const communityRemark = "谷歌交流群";
+const communityRemark = "谷歌羊毛";
 const heigeWebsite = "https://www.heigeai.com/";
 const heigeWechat = "https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NTg4NzM4OA==#wechat_redirect";
 const heigeDouyin = "https://www.douyin.com/user/MS4wLjABAAAASndirSLd4pEnsvTanPmm1OU_WHwTuNcFjfAreF3z0qM";
@@ -100,14 +100,6 @@ function renderSettings() {
   });
 }
 
-function groupQr() {
-  return `<img class="community-qr" src="/brand/wechat-group.png" width="560" height="560" alt="${t("谷歌羊毛管理器交流群二维码", "Google Perks Manager WeChat group QR code")}">`;
-}
-
-function groupValidity() {
-  return t("2026 年 11 月 27 日前有效", "Valid before November 27, 2026");
-}
-
 function personalQr() {
   const label = t("黑哥的个人微信二维码", "Heige’s personal WeChat QR code");
   return appInfo.hasContactQr
@@ -116,7 +108,7 @@ function personalQr() {
 }
 
 function friendRequestNote() {
-  return `<p class="panel-note">${t("好友申请请备注", "Friend request note")} <strong>${communityRemark}</strong></p>
+  return `<p class="panel-note">${t(`进交流群备注：<strong>${communityRemark}</strong>`, `Add WeChat with note "<strong>${communityRemark}</strong>" to join the group`)}</p>
     <div class="community-actions">
       ${button(t("复制备注", "Copy note"), "settings-copy", "compact")}
       <span class="copy-status" role="status"></span>
@@ -126,21 +118,14 @@ function friendRequestNote() {
 function renderCommunity() {
   return `<section class="panel community-card" aria-labelledby="community-title">
     <h2 id="community-title">${t("微信交流", "WeChat community")}</h2>
-    <div class="community-options">
-      <section class="community-option" aria-labelledby="group-qr-title">
-        <h3 id="group-qr-title">${t("扫码直接进群", "Join the group")}</h3>
-        <button type="button" class="community-qr-button" data-action="settings-enlarge-group" aria-label="${t("放大群聊二维码", "Enlarge the group QR code")}">
-          ${groupQr()}
-        </button>
-        <p class="panel-note">${groupValidity()}</p>
-      </section>
-      <section class="community-option" aria-labelledby="personal-qr-title">
-        <h3 id="personal-qr-title">${t("添加黑哥微信", "Add Heige on WeChat")}</h3>
-        <button type="button" class="community-qr-button" data-action="settings-enlarge-personal" aria-label="${t("放大个人微信二维码", "Enlarge the personal WeChat QR code")}">
-          ${personalQr()}
-        </button>
+    <div class="community-body">
+      <button type="button" class="community-qr-button" data-action="settings-enlarge-personal" aria-label="${t("放大个人微信二维码", "Enlarge the personal WeChat QR code")}">
+        ${personalQr()}
+      </button>
+      <div class="community-copy">
+        <h3>${t("扫码添加黑哥个人微信", "Add Heige on WeChat")}</h3>
         ${friendRequestNote()}
-      </section>
+      </div>
     </div>
   </section>`;
 }
@@ -208,11 +193,6 @@ function settingsAction(action, control) {
     setDialog(t("关注问问黑哥", "Follow Ask Heige"), `<div class="qr-dialog">
       <img class="official-qr" src="/brand/wechat-official.png" width="640" height="640" alt="${t("问问黑哥微信公众号二维码", "Ask Heige WeChat Official Account QR code")}">
       ${externalLink(t("打开公众号", "Open on WeChat"), heigeWechat, "text compact")}
-    </div>`);
-  } else if (action === "settings-enlarge-group") {
-    setDialog(t("谷歌羊毛管理器交流群", "Google Perks Manager WeChat group"), `<div class="qr-dialog">
-      ${groupQr()}
-      <p class="panel-note">${groupValidity()}</p>
     </div>`);
   } else if (action === "settings-enlarge-personal") {
     setDialog(t("黑哥的个人微信", "Heige on WeChat"), `<div class="qr-dialog">

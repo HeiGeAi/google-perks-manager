@@ -202,12 +202,12 @@ $appAgent = Join-Path $env:LOCALAPPDATA 'Programs\GooglePerksManager\backend\Goo
 - **官方规则与资格说明**：各项 Google 权益的开放地区、年龄限制、套餐管理员资格、Colab 可用机型与计费费率均由 Google 官方决定并以其页面实时显示为准。参考官方入口：[Google AI 套餐总览](https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en) · [Google Developer Program 权益说明](https://developers.google.com/profile/help/benefits?hl=en) · [Google Colab 官方 FAQ](https://research.google.com/colaboratory/faq.html)
 - **开源代码与模型权重许可**：本仓库原创应用源码采用 [MIT 许可证](LICENSE) 开源。品牌素材、第三方依赖与云端部署拉取的模型权重分别适用其各自许可证，安装包内的 `Notices` 目录收录完整第三方依赖声明。其中 [MiniMax H3 开放权重](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) 受其社区许可证与适用机房限制，[Breeze TTS 2](https://huggingface.co/BreezeBlue/Breeze-TTS-2) 自托管权重及生成产物仅限研究与非商业用途。Google 及相关产品名称为其各自权利人所有，本项目为独立开源工具，与 Google 无隶属或官方背书关系。
 
-## 交流群与个人微信
+## 微信交流
 
-| 微信扫码进交流群 | 扫码添加黑哥微信 |
-|---|---|
-| <img src="web/brand/wechat-group.png" width="208" alt="谷歌羊毛管理器交流群二维码"> | <img src="web/brand/wechat-personal.png" width="208" alt="黑哥的个人微信二维码"> |
-| 2026 年 12 月 16 日前有效 | 好友申请请备注 **谷歌交流群** |
+| 扫码添加黑哥个人微信 |
+|---|
+| <img src="web/brand/wechat-personal.png" width="208" alt="黑哥的个人微信二维码"> |
+| 进交流群备注：**谷歌羊毛** |
 
 ## 从源码构建与发布
 

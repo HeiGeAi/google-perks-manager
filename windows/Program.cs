@@ -365,7 +365,7 @@ internal sealed class DesktopWindow : Form
                 return true;
             case "copyCommunityRemark":
                 if (body.ValueKind != JsonValueKind.Null) break;
-                Clipboard.SetText("谷歌交流群");
+                Clipboard.SetText("谷歌羊毛");
                 return true;
             case "copyAgentPrompt":
                 var prompt = body.GetString();

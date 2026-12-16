@@ -588,7 +588,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate, 
             }
             let pasteboard = NSPasteboard.general
             pasteboard.clearContents()
-            replyHandler(pasteboard.setString("谷歌交流群", forType: .string), nil)
+            replyHandler(pasteboard.setString("谷歌羊毛", forType: .string), nil)
         case "setAccountSelection":
             if let account = message.body as? String,
                account.range(of: "^[a-f0-9]{32}$", options: .regularExpression) != nil {

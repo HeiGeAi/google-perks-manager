@@ -204,10 +204,10 @@ Google Perks Manager is strictly a local catalog of official Google benefit link
 
 ## WeChat Community
 
-| Scan to join the group | Scan to add Heige on WeChat |
-|---|---|
-| <img src="web/brand/wechat-group.png" width="208" alt="Google Perks Manager WeChat group QR code"> | <img src="web/brand/wechat-personal.png" width="208" alt="Heige's personal WeChat QR code"> |
-| Valid before December 16, 2026 | Include **谷歌交流群** in your friend request |
+| Scan to add Heige on WeChat |
+|---|
+| <img src="web/brand/wechat-personal.png" width="208" alt="Heige's personal WeChat QR code"> |
+| Add WeChat with note "**谷歌羊毛**" to join the group |
 
 ## Build from Source
 
