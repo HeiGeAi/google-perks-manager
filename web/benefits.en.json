@@ -10,7 +10,7 @@
       "Open the benefits page with the selected subscription account and find the Google Cloud credits card.",
       "Select the billing account, verify its name, and choose Apply.",
       "To apply future credits automatically, choose Always use this billing account. Credits follow the monthly anniversary of the first activation.",
-      "In Cloud Billing, select that account and check the credit and expiration date."
+      "In Cloud Billing, select that account and check the credit and expiration date. Each monthly credit expires one year after it is granted."
     ]
   },
   "cloud-free-trial": {
@@ -51,10 +51,11 @@
   },
   "antigravity-carbon": {
     "title": "Gemini 4 Carbon in Antigravity",
-    "summary": "Ultra personal plans include access to Gemini 4 Carbon in Antigravity.",
-    "eligibility": "Check available models and baseline usage in the signed-in Antigravity account.",
+    "summary": "Paid Google AI Pro and both Ultra plans include Gemini 4 Carbon in Antigravity.",
+    "eligibility": "Pro free trials usually get Gemini 4 Hydrogen with lower limits, except Pro trials redeemed with an eligible premium device. Check available models and baseline usage in the signed-in Antigravity account.",
     "action_label": "Open Antigravity",
     "plan_values": {
+      "pro": "Paid plans",
       "ultra-5x": "Included",
       "ultra-20x": "Included"
     }
@@ -320,13 +321,14 @@
   "project-genie": {
     "title": "Project Genie",
     "summary": "Generate and explore interactive worlds from text or images.",
-    "eligibility": "Ultra 20x only. Requires age 18+ in a supported region.",
+    "eligibility": "Both Ultra plans (5x and 20x) only. Requires age 18+ in a supported region. Capacity is not guaranteed.",
     "action_label": "Open Project Genie",
     "steps": [
-      "Open Google Labs with the Ultra 20x account to check access."
+      "Open Google Labs with the Ultra account to check access."
     ],
     "comparison": "Project Genie",
     "plan_values": {
+      "ultra-5x": "Included",
       "ultra-20x": "Included"
     }
   },
@@ -390,7 +392,7 @@
   "playground": {
     "title": "Google Playground",
     "summary": "Create and play custom games with AI. Generation limits depend on the plan.",
-    "eligibility": "Google's plan page lists availability in the US and India. Account eligibility is shown in Playground.",
+    "eligibility": "Google lists it in select countries for ages 18+, in English only. Account eligibility is shown in Playground.",
     "action_label": "Open Playground",
     "steps": [
       "Sign in to Playground with the subscribed account to check its generation tools and limits."
@@ -404,7 +406,7 @@
   "google-store-rewards": {
     "title": "Google Store rewards",
     "summary": "Earn 10% back as Google Store credit on eligible hardware and accessories. Use the credit on a future purchase.",
-    "eligibility": "For eligible paid plan managers in the US, Canada, UK, Germany and Australia. Trials and family group members are excluded.",
+    "eligibility": "For eligible paid plan managers in the US, Canada, UK, Germany and Australia. Trials and family group members are excluded. Credit is capped at 150 USD per order and 250 USD per year, and expires 365 days after it is issued.",
     "action_label": "Open Google Store",
     "steps": [
       "Sign in to Google Store with the account that pays for Google One. Check the expected credit at checkout.",
@@ -441,7 +443,7 @@
   "gemini-tasks": {
     "title": "Tasks in Gemini",
     "summary": "Assign multi-step tasks or schedule recurring work in Gemini. Usage limits vary by tier.",
-    "eligibility": "Ages 18+. Requires a personal account and Gemini History. Free accounts can use tasks in Australia, Canada, India, Japan, South Korea and the US. Other supported regions require Pro or Ultra. The EEA, Nigeria, Switzerland and the UK currently lack access.",
+    "eligibility": "Ages 18+. Requires a personal account and Gemini History. Available wherever Gemini Apps are supported except the EEA, Nigeria, Switzerland and the UK. Higher plans get more usage.",
     "action_label": "Open Gemini tasks",
     "steps": [
       "Sign in to Gemini on the web, Mac or mobile and check the tasks controls and available usage.",
@@ -558,5 +560,18 @@
       "Open Google One benefits and read the terms of each offer shown for the account.",
       "Review redeemed offers in your benefits history."
     ]
+  },
+  "pillowfort": {
+    "title": "Pillowfort",
+    "summary": "Create, edit and remix playable 2D and 3D browser games with AI tools and no code, or play games made by others.",
+    "eligibility": "Ages 18+, in a supported region, as the Google One plan manager on a personal account. Usage limits depend on the plan. Google's Pro benefits page also lists it, but the benefit restrictions page says Ultra plan managers only, so check your account for Pro access.",
+    "action_label": "Open Pillowfort",
+    "steps": [
+      "Open Pillowfort with the plan manager's personal account and check the creation tools and limits."
+    ],
+    "plan_values": {
+      "ultra-5x": "Included",
+      "ultra-20x": "Included"
+    }
   }
 }
