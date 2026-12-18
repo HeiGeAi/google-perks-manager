@@ -67,7 +67,8 @@ function isRecent(item) {
 }
 
 function renderWhatsNew(catalog) {
-  const fresh = catalog.filter(isRecent);
+  // Newest first; every update stays visible for RECENT_DAYS.
+  const fresh = catalog.filter(isRecent).sort((a, b) => b.new_on.localeCompare(a.new_on));
   if (!fresh.length) return "";
   const pools = catalog.filter(item => item.comparison && item.table_rank && item.table_rank <= 4)
     .sort((a, b) => a.table_rank - b.table_rank);

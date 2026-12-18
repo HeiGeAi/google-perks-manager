@@ -1,4 +1,5 @@
 import json
+import re
 import unittest
 from pathlib import Path
 
@@ -31,7 +32,7 @@ class BenefitCatalogTests(unittest.TestCase):
         row = self.by_id["third-party-agents"]
         for name in REQUIRED:
             self.assertTrue(row.get(name), name)
-        self.assertEqual(row["checked_on"], "2026-12-10")
+        self.assertGreaterEqual(row["checked_on"], "2026-12-10")
         self.assertTrue(row["source_url"].startswith("https://blog.google/"))
         self.assertTrue(row["independent_quota"])
         self.assertEqual(row["expires_on"], "2027-01-09")
@@ -62,6 +63,56 @@ class BenefitCatalogTests(unittest.TestCase):
         self.assertEqual(new["new_on"], "2026-12-10")
         for name in ("new_headline", "new_summary"):
             self.assertTrue(new[name] and self.english["third-party-agents"][name], name)
+
+    def test_every_entry_has_a_checked_date_and_https_links(self):
+        for row in self.catalog:
+            for name in ("id", "title", "provider", "summary", "eligibility", "action_label", "claim_url",
+                         "source_url", "checked_on"):
+                self.assertTrue(row.get(name), (row["id"], name))
+            self.assertRegex(row["checked_on"], r"^2026-\d{2}-\d{2}$", row["id"])
+            for name in ("claim_url", "verification_url", "source_url"):
+                if name in row:
+                    self.assertTrue(row[name].startswith("https://"), (row["id"], name))
+
+    def test_chinese_copy_has_no_doubled_or_spaced_full_stops(self):
+        for row in self.catalog:
+            text = json.dumps({k: row[k] for k in ("summary", "eligibility", "steps") if k in row}, ensure_ascii=False)
+            self.assertNotIn("。。", text, row["id"])
+            self.assertNotIn("。 ", text, row["id"])
+
+    def test_plan_changes_verified_on_2026_12_18(self):
+        self.assertEqual(set(self.by_id["project-genie"]["plan_values"]), {"ultra-5x", "ultra-20x"})
+        self.assertEqual(set(self.by_id["antigravity-carbon"]["plan_values"]), {"pro", "ultra-5x", "ultra-20x"})
+        pillowfort = self.by_id["pillowfort"]
+        self.assertEqual(set(pillowfort["plan_values"]), {"ultra-5x", "ultra-20x"})
+        self.assertIn("Pro", pillowfort["eligibility"])
+        self.assertEqual(self.english["project-genie"]["plan_values"]["ultra-5x"], "Included")
+
+    def test_latest_update_summarises_the_2026_12_18_changes(self):
+        row, translated = self.by_id["pillowfort"], self.english["pillowfort"]
+        self.assertEqual(row["new_on"], "2026-12-18")
+        for text in (row["new_headline"], row["new_summary"]):
+            for forbidden in ("——", "—", "--", "「", "」", "『", "』"):
+                self.assertNotIn(forbidden, text)
+        for name in ("Pillowfort", "Project Genie", "Ultra 5x", "Gemini 4 Carbon", "Antigravity"):
+            self.assertIn(name, row["new_summary"])
+            self.assertIn(name, translated["new_summary"])
+        self.assertTrue(translated["new_headline"])
+        # The pilot announcement stays listed until the pilot ends.
+        self.assertGreater(self.by_id["third-party-agents"]["expires_on"], row["new_on"])
+
+    def test_documented_perk_count_matches_the_catalog(self):
+        count = len(self.catalog)
+        for name in ("README.md", "README.en.md", "llms.txt"):
+            text = (ROOT / name).read_text(encoding="utf-8")
+            stated = {int(n) for n in re.findall(r"(\d+)(?: 项| official| Official|-perk| items| official Google perks)", text)}
+            self.assertEqual(stated, {count}, name)
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn(f"](#内置-{count}-项-google-官方权益速查)", readme)
+        self.assertIn(f"## 内置 {count} 项 Google 官方权益速查", readme)
+        english = (ROOT / "README.en.md").read_text(encoding="utf-8")
+        self.assertIn(f"](#{count}-official-google-perks-reference)", english)
+        self.assertIn(f"## {count} Official Google Perks Reference", english)
 
 
 if __name__ == "__main__":

@@ -1,15 +1,15 @@
 # 谷歌羊毛管理器 | Google Perks Manager
 
-[![Release](https://img.shields.io/badge/release-v0.10.5-2563eb.svg)](https://github.com/HeiGeAi/google-perks-manager/releases/latest)
+[![Release](https://img.shields.io/badge/release-v0.10.6-2563eb.svg)](https://github.com/HeiGeAi/google-perks-manager/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-macOS%2014%2B%20%7C%20Windows%2010%2F11-0f172a.svg)](#安装与更新)
 [![License](https://img.shields.io/badge/license-MIT-16a34a.svg)](LICENSE)
 [![Agent CLI](https://img.shields.io/badge/agent-CLI%20ready-d97706.svg)](#一键接入-ai-agent)
 
-[English](README.en.md) · [下载最新版 Releases](https://github.com/HeiGeAi/google-perks-manager/releases/latest) · [41 项官方权益速查](#内置-40-项-google-官方权益速查) · [安装与更新](#安装与更新) · [真机实测与演示](#真机界面与实测演示) · [常见问题 FAQ](#常见问题-faq) · [llms.txt](llms.txt)
+[English](README.en.md) · [下载最新版 Releases](https://github.com/HeiGeAi/google-perks-manager/releases/latest) · [42 项官方权益速查](#内置-42-项-google-官方权益速查) · [安装与更新](#安装与更新) · [真机实测与演示](#真机界面与实测演示) · [常见问题 FAQ](#常见问题-faq) · [llms.txt](llms.txt)
 
-**谷歌羊毛管理器（Google Perks Manager）** 是由 [HeiGeAi](https://github.com/HeiGeAi) 开源的本地跨平台桌面应用（支持 macOS Apple 芯片与 Windows x64，MIT 许可证，当前版本 v0.10.5）。
+**谷歌羊毛管理器（Google Perks Manager）** 是由 [HeiGeAi](https://github.com/HeiGeAi) 开源的本地跨平台桌面应用（支持 macOS Apple 芯片与 Windows x64，MIT 许可证，当前版本 v0.10.6）。
 面向订阅了 Google One（Google AI Pro、Ultra 5x、Ultra 20x）、符合学生优惠或加入 Google Developer Program 的开发者、AI 创作者与多账号用户。
-内置 41 项 Google 官方权益额度表与直达核验入口（覆盖月度最高 100 美元 Google Cloud 抵用金、最高 2,000 CU Colab 算力、Gemini 与 Antigravity 高级额度、Flow 视频积分、YouTube 会员等），并支持按账号隔离管理 Colab GPU（A100 / H100 / G4 / L4）一键部署私有 ComfyUI、MiniMax H3 视频与 Breeze TTS 2 配音。
+内置 42 项 Google 官方权益额度表与直达核验入口（覆盖月度最高 100 美元 Google Cloud 抵用金、最高 2,000 CU Colab 算力、Gemini 与 Antigravity 高级额度、Flow 视频积分、YouTube 会员等），并支持按账号隔离管理 Colab GPU（A100 / H100 / G4 / L4）一键部署私有 ComfyUI、MiniMax H3 视频与 Breeze TTS 2 配音。
 
 ## 项目基础信息
 
@@ -18,7 +18,7 @@
 | 项目名称 | 谷歌羊毛管理器（Google Perks Manager） |
 | 代码仓库 | [HeiGeAi/google-perks-manager](https://github.com/HeiGeAi/google-perks-manager) |
 | 作者与维护方 | [HeiGeAi](https://github.com/HeiGeAi)（问问黑哥，[heigeai.com](https://www.heigeai.com/)） |
-| 当前版本 | `v0.10.5`（[查看最新发行包](https://github.com/HeiGeAi/google-perks-manager/releases/latest)） |
+| 当前版本 | `v0.10.6`（[查看最新发行包](https://github.com/HeiGeAi/google-perks-manager/releases/latest)） |
 | 支持平台 | macOS 14.0 及以上（Apple 芯片 arm64）、Windows 10 / 11 x64（内部版本 19041 及以上） |
 | 界面语言 | 简体中文、English（默认跟随系统语言） |
 | 开源许可证 | 原创应用源码采用 [MIT 许可证](LICENSE)（第三方依赖与开源模型权重适用各自许可） |
@@ -31,21 +31,21 @@ Google 订阅会员（Google One / Google AI Pro / Google AI Ultra）与开发�
 | 模块 | 核心能力 |
 |---|---|
 | 多账号隔离管理 | 通过官方 `google-colab-cli` 授权或本机桌面 OAuth 连接多个 Google 账号，以自定义备注识别账号，凭证按账号独立保存在本地。 |
-| 41 项官方权益核对 | 横向对比 Google AI Pro、Ultra 5x、Ultra 20x 与独立免费资格的官方额度、地区要求和试用限制，直达 Google 官方领取与核验页，并在本地按账号记录核验状态。 |
+| 42 项官方权益核对 | 横向对比 Google AI Pro、Ultra 5x、Ultra 20x 与独立免费资格的官方额度、地区要求和试用限制，直达 Google 官方领取与核验页，并在本地按账号记录核验状态。 |
 | Colab 实例与算力看板 | 按账号实时刷新 Colab 算力单位（CU）余额、每小时消耗费率与运行中实例，按需申请与释放 CPU、T4、L4、A100、H100、G4 GPU 及 V5E1、V6E1 TPU（支持高系统内存）。 |
 | 一键部署与音视频创作 | 在指定账号的 Colab 实例上一键部署私有 ComfyUI、MiniMax H3（带音轨视频）、Wan2.2 TI2V 5B、Breeze TTS 2 配音或 Qwen3 0.6B，生成后自动校验拉回本机并防止未取回前误释放实例。 |
 | 云盘项目归档与 Agent 接入 | 支持将本机作品按项目目录一键归档至 Google Drive 桌面同步文件夹；内置 `GoogleManagerService --agent` 本地 CLI，供 Claude Code、Antigravity、OpenClaw 等本地 Agent 调用。 |
 
-## 内置 41 项 Google 官方权益速查
+## 内置 42 项 Google 官方权益速查
 
-以下额度提取自应用内置的 `benefits.json` 目录（按标准付费套餐核对，核对日期 2026-11-24）。实际适用地区、家庭管理员资格与到账额度以 Google 账号官方页面显示为准。
+以下额度提取自应用内置的 `benefits.json` 目录（按标准付费套餐核对，核对日期 2026-12-18）。实际适用地区、家庭管理员资格与到账额度以 Google 账号官方页面显示为准。
 
 | 权益项目 | Google AI Pro | Google AI Ultra 5x | Google AI Ultra 20x | 官方来源分类 |
 |---|---|---|---|---|
 | 月度 Google Cloud 抵用金 | **10** 美元/月 | **40** 美元/月 | **100** 美元/月 | Google Developer Program |
 | Colab 算力单位 | **200** CU/月 | **1,000** CU/月 | **2,000** CU/月 | Google Colab |
 | Gemini 高级模型额度 | Pro 基础额度 | **5×** Pro | **20×** Pro | Google Gemini |
-| Antigravity 智能代理额度 | Pro 基础额度 | **5×** Pro（含 Gemini 4 Carbon） | **20×** Pro（含 Gemini 4 Carbon） | Google Antigravity |
+| Antigravity 智能代理额度 | Pro 基础额度（付费版含 Gemini 4 Carbon） | **5×** Pro（含 Gemini 4 Carbon） | **20×** Pro（含 Gemini 4 Carbon） | Google Antigravity |
 | Ultra 第三方编码工具额度（试点，到 2027-01-09） | 不可用 | **独立月度池**（Pi、Hermes Agent、OpenCode 等 7 个工具共用，不占 Antigravity、Gemini 应用、AI Studio 额度，数字未公布） | **独立月度池**（同左） | Google AI Ultra |
 | Google Flow 视频积分 | **1,000** 点/月 | **10,000** 点/月（支持 4K 超分） | **25,000** 点/月（支持 4K 超分与部分模式 0 点低优生成） | Google One / Flow |
 | Flow Music 音乐点数 | **10,000** 点/月 | **30,000** 点/月 | **30,000** 点/月 | Google Flow Music |
@@ -53,13 +53,13 @@ Google 订阅会员（Google One / Google AI Pro / Google AI Ultra）与开发�
 | Google One 云存储 | **5 或 10** TB | **20** TB | **30** TB | Google One |
 | YouTube 会员 | Premium Lite 个人版 | Premium 家庭版（含 Music） | Premium 家庭版（含 Music） | Google One |
 | Google Store 硬件购物金 | **10%** 返还 | **10%** 返还 | **10%** 返还 | Google Store（限美/加/英/德/澳付费管理员） |
-| Project Genie 交互世界 | 本档无此项 | 本档无此项 | **可使用** | Google Labs |
+| Project Genie 交互世界 | 本档无此项 | **可使用** | **可使用** | Google Labs |
 | 家庭共享 | 最多共享给 **5** 人 | 最多共享给 **5** 人 | 最多共享给 **5** 人 | Google One |
 
 除上表外，应用目录还完整收录以下官方权益卡片与领取步骤：
 
 - **无需付费订阅也可按独立资格核对的免费权益**：Google Cloud 新客最高 **300 美元** 试用金（有效期最长 90 天）、Google Developer Program 免费标准档每月 **35 个 Google Skills 实操学习点**（需加入 Google Cloud Innovators 或合资格计划）、Google Codelabs 与开发者活动实验试用点、Google One 账号专属与限时优惠。
-- **跨产品 AI 与会员能力**：Google AI Studio 网页扩展额度、Android Studio 中的 Gemini、Gemini 定时与多步骤任务、Google 搜索 AI 模式、Chrome 自动浏览、Gmail / Google 文档 / Vids 中的 Gemini、Google Pics 画布生图、Gmail AI Inbox、Workspace Live 实时语音、Google 相册 Remix 与 Veo 照片转视频额度、Google Earth 中的 Gemini、Google Meet 高级会议（100 人 / 24 小时）、Google 日历高级预约、Google Home Premium、Google Health Premium、Google Finance 深度搜索、Dreambeans、Google TV Create Hub、Google Playground 等。
+- **跨产品 AI 与会员能力**：Google AI Studio 网页扩展额度、Android Studio 中的 Gemini、Gemini 定时与多步骤任务、Google 搜索 AI 模式、Chrome 自动浏览、Gmail / Google 文档 / Vids 中的 Gemini、Google Pics 画布生图、Gmail AI Inbox、Workspace Live 实时语音、Google 相册 Remix 与 Veo 照片转视频额度、Google Earth 中的 Gemini、Pillowfort 与 Google Playground 游戏创作、Google Meet 高级会议（100 人 / 24 小时）、Google 日历高级预约、Google Home Premium、Google Health Premium、Google Finance 深度搜索、Dreambeans、Google TV Create Hub 等。
 - **学生优惠与试用期限制提示**：免费试用期通常不含 YouTube Premium Lite，且 Colab 算力有单独试用限制；部分地区提供独立的 Google AI Pro 与 YouTube Premium 学生优惠组合，应用内置官方学生优惠与试用限制核对直达链接。
 
 ## 真机界面与实测演示
@@ -149,7 +149,7 @@ open "/Applications/谷歌羊毛管理器.app"
 
 ## 一键接入 AI Agent
 
-在应用侧栏点击“一键接入 Agent”即可复制带当前安装路径的提示词，发给运行在同一台电脑上的终端 AI Agent（如 Claude Code、Antigravity、OpenClaw、Hermes、Cursor 等）。Agent 可通过本地命令行读取 41 项权益目录、官方领取步骤、各账号连接状态、已核对的 CU 余额、任务进度与本地作品路径。
+在应用侧栏点击“一键接入 Agent”即可复制带当前安装路径的提示词，发给运行在同一台电脑上的终端 AI Agent（如 Claude Code、Antigravity、OpenClaw、Hermes、Cursor 等）。Agent 可通过本地命令行读取 42 项权益目录、官方领取步骤、各账号连接状态、已核对的 CU 余额、任务进度与本地作品路径。
 
 macOS 终端调用示例：
 
@@ -229,7 +229,7 @@ python -B -m unittest discover -s tests
 维护者发版时，可下载通过安装验收的 Windows 安装器，配合 Python 3.11+、OpenSSL 3 和位于源码树外的本机 Ed25519 私钥生成跨平台签名清单（仓库内的 `macos/UpdatePublicKey.txt` 供客户端校验更新）：
 
 ```bash
-python3 scripts/prepare_release.py --output dist/release-v0.10.5 \
+python3 scripts/prepare_release.py --output dist/release-v0.10.6 \
   --windows-installer dist/GooglePerksManager-Windows-x64-Setup.exe \
   --openssl "$(brew --prefix openssl@3)/bin/openssl" \
   --signing-key "/absolute/path/to/release-ed25519.pem"

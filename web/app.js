@@ -356,7 +356,7 @@ function disconnectAccount(profile) {
     <p class="panel-note">${t("已启动的实例由 Colab 继续管理。需要停止实例时，请先到 Colab 操作。", "Running instances stay in Colab. To stop an instance, release it in Colab before disconnecting.")}</p>`,
   t("移除授权", "Disconnect"), async () => {
     await change(accountPath(profile, "/disconnect"), {});
-    announce(t("已移除这个账号在本机的授权。", "Account disconnected on this Mac."));
+    announce(t("已移除这个账号在本机的授权。", "Account disconnected on this computer."));
   }, "danger");
 }
 
