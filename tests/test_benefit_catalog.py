@@ -88,6 +88,19 @@ class BenefitCatalogTests(unittest.TestCase):
         self.assertIn("Pro", pillowfort["eligibility"])
         self.assertEqual(self.english["project-genie"]["plan_values"]["ultra-5x"], "Included")
 
+    def test_latest_update_summarises_the_2026_12_18_changes(self):
+        row, translated = self.by_id["pillowfort"], self.english["pillowfort"]
+        self.assertEqual(row["new_on"], "2026-12-18")
+        for text in (row["new_headline"], row["new_summary"]):
+            for forbidden in ("——", "—", "--", "「", "」", "『", "』"):
+                self.assertNotIn(forbidden, text)
+        for name in ("Pillowfort", "Project Genie", "Ultra 5x", "Gemini 4 Carbon", "Antigravity"):
+            self.assertIn(name, row["new_summary"])
+            self.assertIn(name, translated["new_summary"])
+        self.assertTrue(translated["new_headline"])
+        # The pilot announcement stays listed until the pilot ends.
+        self.assertGreater(self.by_id["third-party-agents"]["expires_on"], row["new_on"])
+
     def test_documented_perk_count_matches_the_catalog(self):
         count = len(self.catalog)
         for name in ("README.md", "README.en.md", "llms.txt"):

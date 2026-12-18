@@ -40,6 +40,57 @@ class ServiceTextTests(unittest.TestCase):
         for script in (ROOT / "web").glob("*.js"):
             self.assertNotIn("this Mac", script.read_text(encoding="utf-8"), script.name)
 
+    def test_current_chinese_text_does_not_assume_a_mac(self):
+        # Shared backend and web text appears on Windows too. These two keys only translate
+        # phases saved by macOS v0.7.0 and earlier; the Windows app was added after them.
+        legacy = {"音画合成在此 Mac 上执行。", "作品已保存到这台 Mac"}
+        found = []
+        sources = [*sorted((ROOT / "google_manager").glob("*.py")), *sorted((ROOT / "recipes").glob("*.py"))]
+        for source in sources:
+            for node in ast.walk(ast.parse(source.read_text(encoding="utf-8"))):
+                if isinstance(node, ast.Constant) and isinstance(node.value, str) \
+                        and HAN.search(node.value) and "Mac" in node.value:
+                    found.append(f"{source.name}:{node.lineno}")
+        for script in [*(ROOT / "web").glob("*.js"), *(ROOT / "windows").glob("*.cs")]:
+            for number, line in enumerate(script.read_text(encoding="utf-8").splitlines(), 1):
+                chinese = [text for text in re.findall(r'"([^"]*)"', line) if HAN.search(text) and "Mac" in text]
+                found.extend(f"{script.name}:{number}" for text in chinese if text not in legacy)
+        self.assertEqual(found, [])
+
+    def test_whats_new_lists_every_recent_update_newest_first(self):
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("Node.js is not installed")
+        script = (
+            "const RealDate = Date; const fixed = RealDate.parse('2026-12-18T12:00:00Z');\n"
+            "globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.length ? a : [fixed])); }"
+            " static now() { return fixed; } };\n"
+            "const appInfo = { effectiveLanguage: process.argv[2] };\n"
+            "const t = (zh, en) => appInfo.effectiveLanguage === 'en' ? en : zh;\n"
+            "const escapeHtml = value => String(value ?? '');\n"
+            + (ROOT / "web" / "benefits.js").read_text(encoding="utf-8")
+            + "\nconst catalog = JSON.parse(require('fs').readFileSync(process.argv[1], 'utf8'));"
+            + "\nconst english = JSON.parse(require('fs').readFileSync(process.argv[3], 'utf8'));"
+            + "\nbenefitEnglish = english;"
+            + "\nprocess.stdout.write(renderWhatsNew(catalog.map(localizedBenefit)));"
+        )
+        catalog = json.loads((ROOT / "benefits.json").read_text(encoding="utf-8"))
+        english = json.loads((ROOT / "web" / "benefits.en.json").read_text(encoding="utf-8"))
+        rows = {row["id"]: row for row in catalog}
+        for language, headlines in (
+            ("zh-CN", [rows["pillowfort"]["new_headline"], rows["third-party-agents"]["new_headline"]]),
+            ("en", [english["pillowfort"]["new_headline"], english["third-party-agents"]["new_headline"]]),
+        ):
+            result = subprocess.run(
+                [node, "-e", script, str(ROOT / "benefits.json"), language, str(ROOT / "web" / "benefits.en.json")],
+                capture_output=True, text=True, encoding="utf-8", timeout=30, check=True)
+            html = result.stdout
+            positions = [html.find(headline) for headline in headlines]
+            self.assertTrue(all(position >= 0 for position in positions), (language, positions))
+            self.assertLess(positions[0], positions[1], language)
+            self.assertIn('datetime="2026-12-18"', html)
+            self.assertIn('datetime="2026-12-10"', html)
+
     def test_composed_messages_translate_in_english(self):
         node = shutil.which("node")
         if not node:
