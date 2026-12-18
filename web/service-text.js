@@ -9,8 +9,29 @@ const serviceTextEnglish = {
   "这个同步目录已关联其他账号，请选择目标账号的目录。": "Another account already uses this sync folder. Choose the destination account’s folder.",
   "本机作品缺少校验值，无法转存。": "The local output is missing a checksum and could not be copied.",
   "无法写入同步目录，请检查 Google Drive 桌面版的状态后重试。": "Could not write to the sync folder. Check Google Drive for desktop and try again.",
-  "谷歌管理器只能通过本机地址访问。": "Google Perks Manager can only be accessed from this Mac.",
+  "谷歌管理器只能通过本机地址访问。": "Google Perks Manager can only be accessed from this computer.",
+  "谷歌羊毛管理器只能通过本机地址访问。": "Google Perks Manager can only be accessed from this computer.",
   "请求来源不属于当前谷歌管理器页面。": "The request did not come from the current app window.",
+  "请求来源不属于当前谷歌羊毛管理器页面。": "The request did not come from the current app window.",
+  "正在安装更新，请在应用重启后重试。": "An update is being installed. Try again after the app restarts.",
+  "有账号或创作操作正在处理。": "An account or Studio operation is still in progress.",
+  "请先处理正在等待的账号授权或 Colab 操作。": "Finish the pending account authorization or Colab operation first.",
+  "请等待正在处理的创作任务。": "Wait for the Studio job that is being processed.",
+  "请先核对进行中或待取回的创作任务。": "Check Studio jobs that are running or waiting to be retrieved first.",
+  "更新请求未通过本机验证。": "The update request failed local verification.",
+  "本机无法保存授权，请回到谷歌羊毛管理器重新连接。": "Could not save authorization on this computer. Reconnect the account in the app.",
+  "请先在这台实例上完成应用部署。": "Deploy the app on this instance first.",
+  "视频生成需要 Colab GPU 实例。": "Video generation requires a Colab GPU instance.",
+  "请选择支持的视频模型。": "Choose a supported video model.",
+  "请选择可部署的项目。": "Choose a project that can be deployed.",
+  "云端结果的引擎与任务要求不一致。": "The engine returned by Colab does not match the requested engine.",
+  "远端无法启动任务进程。": "The instance could not start the job process.",
+  "实例磁盘空间不足。请使用空间更大的实例或已有的模型缓存。": "The instance is low on disk space. Use a larger instance or an existing model cache.",
+  "H3 需要可识别的 NVIDIA GPU。请选 G4、H100、A100、L4 或 T4。": "H3 needs a recognized NVIDIA GPU. Choose G4, H100, A100, L4, or T4.",
+  "应用端口已被占用。请选择另一台实例，或在原工作台结束服务后重试。": "The app port is already in use. Choose another instance, or stop the existing workspace service and try again.",
+  "应用启动失败。请核对这台实例的依赖、内存和磁盘空间。": "The app could not start. Check this instance’s dependencies, memory, and disk space.",
+  "此实例已打开基础 ComfyUI。请在专用实例部署旧工作流节点。": "This instance already runs the basic ComfyUI. Deploy the legacy workflow nodes on a separate instance.",
+  "Qwen 运行库归档包含不支持的路径。": "The Qwen runtime archive contains an unsupported path.",
   "请求需使用 JSON 格式。": "The request must use JSON.",
   "请求长度无效。": "The request length is invalid.",
   "请求长度不符合要求。": "The request size is outside the supported range.",
@@ -21,10 +42,10 @@ const serviceTextEnglish = {
   "本机服务暂时无法处理请求。": "The local service could not process the request. Try again.",
   "请在 Google 页面完成授权，然后返回账号页。": "Complete authorization on Google, then return to Accounts.",
   "已用 Google 核对邮箱并连接这个账号。": "Google verified the email address and connected this account.",
-  "已移除这个账号在本机的授权。": "This account’s authorization was removed from this Mac.",
+  "已移除这个账号在本机的授权。": "This account’s authorization was removed from this computer.",
   "接口不存在。": "The requested endpoint does not exist.",
   "登录响应无法核对，请重新连接。": "The Google sign-in response could not be verified. Reconnect the account.",
-  "本机无法保存授权，请回到谷歌管理器重新连接。": "Could not save authorization on this Mac. Reconnect the account in the app.",
+  "本机无法保存授权，请回到谷歌管理器重新连接。": "Could not save authorization on this computer. Reconnect the account in the app.",
   "请选择当前用户专用的数据目录，目录权限应为 700。": "Choose a data directory owned by the current user with permissions set to 700.",
   "本机数据文件的权限不符合要求。": "A local data file has incorrect permissions.",
   "本机数据无法读取，请核对权限与文件。": "Could not read the local data. Check the file and its permissions.",
@@ -111,7 +132,7 @@ const serviceTextEnglish = {
   "请选择已生成的媒体。": "Choose a completed media output.",
   "请切换到保存这份作品的 Google 账号。": "Switch to the Google account that saved this output.",
   "请选择可用的创作功能和运行环境。": "Choose a supported job type and runtime.",
-  "音画合成在此 Mac 上执行。": "Video and audio are combined on this Mac.",
+  "音画合成在此 Mac 上执行。": "Video and audio are combined on this computer.",
   "音画合成在本机执行。": "Video and audio are combined on this computer.",
   "Breeze TTS 2 配音在 Colab GPU 上执行。": "Breeze TTS 2 voiceover runs on a Colab GPU.",
   "音色与语气说明最多 400 个字符。": "Voice and delivery instructions can contain up to 400 characters.",
@@ -129,7 +150,7 @@ const serviceTextEnglish = {
   "准备任务": "Preparing the job",
   "这个实例还有未取回的创作任务。请在创作中先核对进度或取回文件。": "This instance has a job whose output has not been retrieved. Check it in Studio first.",
   "实例已释放，作品未取回。": "The instance was stopped before the output was retrieved.",
-  "作品已保存到这台 Mac": "Output saved to this Mac",
+  "作品已保存到这台 Mac": "Output saved on this computer",
   "作品已保存到本机": "Output saved on this computer",
   "合成配音与画面": "Combining voiceover and video",
   "核对所选实例并提交任务": "Checking the selected instance and submitting the job",
@@ -212,10 +233,13 @@ function serviceText(value, fallback = "The local service could not complete the
   }
   const download = text.match(/^下载并(?:核对视频模型|校验模型) (\d+\/\d+)$/);
   if (download) return "Downloading and verifying model " + download[1];
-  const unverified = " 算力费率待核对。";
+  const node = text.match(/^ComfyUI 已启动，但节点 ([A-Za-z0-9_]+) 没有加载。$/);
+  if (node) return "ComfyUI started, but node " + node[1] + " did not load.";
+  // The service appends this sentence directly after a stop message, without a space.
+  const unverified = "算力费率待核对。";
   if (text.endsWith(unverified)) {
-    const prefix = text.slice(0, -unverified.length);
-    if (Object.hasOwn(serviceTextEnglish, prefix)) return serviceTextEnglish[prefix] + " " + serviceTextEnglish[unverified.trim()];
+    const prefix = text.slice(0, -unverified.length).trim();
+    if (Object.hasOwn(serviceTextEnglish, prefix)) return serviceTextEnglish[prefix] + " " + serviceTextEnglish[unverified];
   }
   return fallback;
 }
