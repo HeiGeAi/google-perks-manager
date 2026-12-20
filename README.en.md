@@ -2,12 +2,12 @@
 
 [![Release](https://img.shields.io/badge/release-v0.10.6-2563eb.svg)](https://github.com/HeiGeAi/google-perks-manager/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-macOS%2014%2B%20%7C%20Windows%2010%2F11-0f172a.svg)](#installation-and-updates)
-[![License](https://img.shields.io/badge/license-MIT-16a34a.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Agent CLI](https://img.shields.io/badge/agent-CLI%20ready-d97706.svg)](#connect-an-ai-agent)
 
 [简体中文](README.md) · [Latest Releases](https://github.com/HeiGeAi/google-perks-manager/releases/latest) · [42 Official Perks Reference](#42-official-google-perks-reference) · [Installation](#installation-and-updates) · [Live Tests & Screenshots](#live-tests-and-screenshots) · [FAQ](#frequently-asked-questions-faq) · [llms.txt](llms.txt)
 
-**Google Perks Manager (谷歌羊毛管理器)** is an open-source, local-first desktop app by [HeiGeAi](https://github.com/HeiGeAi) for macOS (Apple silicon) and Windows x64, licensed under MIT (latest release v0.10.6).
+**Google Perks Manager (谷歌羊毛管理器)** is a source-available, local-first desktop app by [HeiGeAi](https://github.com/HeiGeAi) for macOS (Apple silicon) and Windows x64, licensed under MIT (latest release v0.10.6).
 Built for developers, AI media creators, and multi-account users subscribed to Google One (Google AI Pro, Ultra 5x, Ultra 20x), student offers, or the Google Developer Program.
 It catalogs 42 official Google benefits with direct claim and verification links (including up to $100/month in Google Cloud credits, up to 2,000 Colab compute units, Gemini and Antigravity higher quotas, Flow video credits, and YouTube memberships) while isolating per-account Colab GPUs (A100, H100, G4, L4) for one-click private ComfyUI, MiniMax H3 video, and Breeze TTS 2 voiceover workflows.
 
@@ -21,7 +21,7 @@ It catalogs 42 official Google benefits with direct claim and verification links
 | Latest Version | `v0.10.6` ([Download from GitHub Releases](https://github.com/HeiGeAi/google-perks-manager/releases/latest)) |
 | Supported Platforms | macOS 14.0 or newer (Apple silicon arm64), Windows 10 / 11 x64 (build 19041 or later) |
 | UI Languages | English, Simplified Chinese (follows system language by default) |
-| License | Original app source under [MIT License](LICENSE) (third-party dependencies and model weights retain their own licenses) |
+| License | Original app source under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) (third-party dependencies and model weights retain their own licenses) |
 | Privacy & Storage | Local-first architecture; OAuth / Colab tokens and generated files stay in private user folders on your computer |
 
 ## What Problem It Solves
@@ -200,7 +200,7 @@ Google Perks Manager is strictly a local catalog of official Google benefit link
 ## Compliance and Licensing
 
 - **Official Google Eligibility & Terms**: Google determines regional availability, age requirements, plan manager rules, Colab hardware availability, and compute rates on your account pages. Official references: [Google AI Plans](https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en) · [Google Developer Program Benefits](https://developers.google.com/profile/help/benefits?hl=en) · [Google Colab FAQ](https://research.google.com/colaboratory/faq.html)
-- **Open-Source & Model Licenses**: Original application source code is licensed under the [MIT License](LICENSE). Branding assets, third-party packages (listed under `Notices` in distributed builds), and self-hosted model weights carry their respective terms: [MiniMax H3 weights](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) follow the MiniMax H3 Community License, and [Breeze TTS 2](https://huggingface.co/BreezeBlue/Breeze-TTS-2) weights and outputs apply research and non-commercial terms. Google and related product names are trademarks of Google LLC; this project is an independent open-source tool not affiliated with or endorsed by Google.
+- **Code & Model Licenses**: Original application code is available under [MITNC-1.0](LICENSE). Section 2 excludes Anthropic and the other parties defined there. Earlier MIT versions retain their original terms. Branding assets, third-party packages (listed under `Notices` in distributed builds), and self-hosted model weights carry their respective terms: [MiniMax H3 weights](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) follow the MiniMax H3 Community License, and [Breeze TTS 2](https://huggingface.co/BreezeBlue/Breeze-TTS-2) weights and outputs apply research and non-commercial terms. Google and related product names are trademarks of Google LLC; this project is an independent open-source tool not affiliated with or endorsed by Google.
 
 ## WeChat Community
 

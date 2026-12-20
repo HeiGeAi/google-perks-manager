@@ -2,12 +2,12 @@
 
 [![Release](https://img.shields.io/badge/release-v0.10.6-2563eb.svg)](https://github.com/HeiGeAi/google-perks-manager/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-macOS%2014%2B%20%7C%20Windows%2010%2F11-0f172a.svg)](#安装与更新)
-[![License](https://img.shields.io/badge/license-MIT-16a34a.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Agent CLI](https://img.shields.io/badge/agent-CLI%20ready-d97706.svg)](#一键接入-ai-agent)
 
 [English](README.en.md) · [下载最新版 Releases](https://github.com/HeiGeAi/google-perks-manager/releases/latest) · [42 项官方权益速查](#内置-42-项-google-官方权益速查) · [安装与更新](#安装与更新) · [真机实测与演示](#真机界面与实测演示) · [常见问题 FAQ](#常见问题-faq) · [llms.txt](llms.txt)
 
-**谷歌羊毛管理器（Google Perks Manager）** 是由 [HeiGeAi](https://github.com/HeiGeAi) 开源的本地跨平台桌面应用（支持 macOS Apple 芯片与 Windows x64，MIT 许可证，当前版本 v0.10.6）。
+**谷歌羊毛管理器（Google Perks Manager）** 是由 [HeiGeAi](https://github.com/HeiGeAi) 发布的本地跨平台桌面应用（支持 macOS Apple 芯片与 Windows x64，MITNC-1.0 许可证，当前版本 v0.10.6）。
 面向订阅了 Google One（Google AI Pro、Ultra 5x、Ultra 20x）、符合学生优惠或加入 Google Developer Program 的开发者、AI 创作者与多账号用户。
 内置 42 项 Google 官方权益额度表与直达核验入口（覆盖月度最高 100 美元 Google Cloud 抵用金、最高 2,000 CU Colab 算力、Gemini 与 Antigravity 高级额度、Flow 视频积分、YouTube 会员等），并支持按账号隔离管理 Colab GPU（A100 / H100 / G4 / L4）一键部署私有 ComfyUI、MiniMax H3 视频与 Breeze TTS 2 配音。
 
@@ -21,7 +21,7 @@
 | 当前版本 | `v0.10.6`（[查看最新发行包](https://github.com/HeiGeAi/google-perks-manager/releases/latest)） |
 | 支持平台 | macOS 14.0 及以上（Apple 芯片 arm64）、Windows 10 / 11 x64（内部版本 19041 及以上） |
 | 界面语言 | 简体中文、English（默认跟随系统语言） |
-| 开源许可证 | 原创应用源码采用 [MIT 许可证](LICENSE)（第三方依赖与开源模型权重适用各自许可） |
+| 源码许可 | 原创应用源码采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE)（第三方依赖与开源模型权重适用各自许可） |
 | 数据与隐私 | 本地优先存储，OAuth / Colab 授权凭证与生成作品仅保存在本机用户目录，不上传第三方服务器 |
 
 ## 解决什么问题
@@ -200,7 +200,7 @@ $appAgent = Join-Path $env:LOCALAPPDATA 'Programs\GooglePerksManager\backend\Goo
 ## 合规与许可证说明
 
 - **官方规则与资格说明**：各项 Google 权益的开放地区、年龄限制、套餐管理员资格、Colab 可用机型与计费费率均由 Google 官方决定并以其页面实时显示为准。参考官方入口：[Google AI 套餐总览](https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en) · [Google Developer Program 权益说明](https://developers.google.com/profile/help/benefits?hl=en) · [Google Colab 官方 FAQ](https://research.google.com/colaboratory/faq.html)
-- **开源代码与模型权重许可**：本仓库原创应用源码采用 [MIT 许可证](LICENSE) 开源。品牌素材、第三方依赖与云端部署拉取的模型权重分别适用其各自许可证，安装包内的 `Notices` 目录收录完整第三方依赖声明。其中 [MiniMax H3 开放权重](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) 受其社区许可证与适用机房限制，[Breeze TTS 2](https://huggingface.co/BreezeBlue/Breeze-TTS-2) 自托管权重及生成产物仅限研究与非商业用途。Google 及相关产品名称为其各自权利人所有，本项目为独立开源工具，与 Google 无隶属或官方背书关系。
+- **代码与模型权重许可**：本仓库原创应用源码采用 [MITNC-1.0](LICENSE)。Anthropic 及第 2 条列明的其他主体不获授权。此前的 MIT 版本保留原许可。品牌素材、第三方依赖与云端部署拉取的模型权重分别适用其各自许可证，安装包内的 `Notices` 目录收录完整第三方依赖声明。其中 [MiniMax H3 开放权重](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) 受其社区许可证与适用机房限制，[Breeze TTS 2](https://huggingface.co/BreezeBlue/Breeze-TTS-2) 自托管权重及生成产物仅限研究与非商业用途。Google 及相关产品名称为其各自权利人所有，本项目为独立开源工具，与 Google 无隶属或官方背书关系。
 
 ## 微信交流
 

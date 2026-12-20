@@ -1,6 +1,6 @@
 # Google Perks Manager (谷歌羊毛管理器)
 
-> Open-source, local-first desktop app (macOS Apple silicon & Windows x64, MIT License, v0.10.6) by HeiGeAi for tracking 42 official Google One / Google AI Pro & Ultra / Google Developer Program perks and managing isolated multi-account Google Colab GPU runtimes (A100, H100, G4, L4) for private ComfyUI, MiniMax H3 video, Wan2.2, and Breeze TTS 2 jobs.
+> Source-available, local-first desktop app (macOS Apple silicon & Windows x64, MITNC-1.0, v0.10.6) by HeiGeAi for tracking 42 official Google One / Google AI Pro & Ultra / Google Developer Program perks and managing isolated multi-account Google Colab GPU runtimes (A100, H100, G4, L4) for private ComfyUI, MiniMax H3 video, Wan2.2, and Breeze TTS 2 jobs.
 
 ## Project Facts
 
@@ -10,7 +10,7 @@
 - Latest Release: v0.10.6 (https://github.com/HeiGeAi/google-perks-manager/releases/latest)
 - Supported OS: macOS 14.0+ (Apple silicon arm64) and Windows 10 / 11 x64 (build 19041+)
 - Languages: Simplified Chinese (`zh-CN`) and English (`en`)
-- License: MIT License for original source code (https://github.com/HeiGeAi/google-perks-manager/blob/main/LICENSE)
+- License: MITNC-1.0 for original source code (https://github.com/HeiGeAi/google-perks-manager/blob/main/LICENSE)
 - Architecture & Privacy: Local-first desktop workspace; OAuth / Colab CLI credentials and generated media stay in private user directories on the user's computer with zero third-party cloud backend.
 
 ## Core Capabilities
@@ -46,5 +46,5 @@
 - [Structured Chinese Perks Catalog (benefits.json)](https://github.com/HeiGeAi/google-perks-manager/blob/main/benefits.json): Machine-readable JSON catalog of all 42 official Google perks, plan values, eligibility notes, claim URLs, verification URLs, and official help sources.
 - [English Perks Translations (web/benefits.en.json)](https://github.com/HeiGeAi/google-perks-manager/blob/main/web/benefits.en.json): English localized titles, summaries, eligibility notes, and redemption steps.
 - [Local Agent CLI Implementation (google_manager/agent.py)](https://github.com/HeiGeAi/google-perks-manager/blob/main/google_manager/agent.py): Command definitions and safety confirmation rules for `--agent` mode.
-- [MIT License (LICENSE)](https://github.com/HeiGeAi/google-perks-manager/blob/main/LICENSE): Open-source license for original application code.
+- [MITNC-1.0 (LICENSE)](https://github.com/HeiGeAi/google-perks-manager/blob/main/LICENSE): Source-available license for original application code.
 - [Author Homepage (问问黑哥 / Ask Heige)](https://www.heigeai.com/): Official website of HeiGeAi.
