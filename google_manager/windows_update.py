@@ -6,6 +6,7 @@ import hashlib
 import json
 import os
 import re
+import sys
 import tempfile
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -59,7 +60,10 @@ def asset_url(version, asset):
 
 def verified_manifest(raw, signature, version, key=None):
     if key is None:
-        key = base64.b64decode((ROOT / "UpdatePublicKey.txt").read_text().strip(), validate=True)
+        # The Windows bundle copies the pinned key to its root. A source
+        # checkout uses the same location as the signed release builder.
+        key_dir = ROOT if getattr(sys, "frozen", False) else ROOT / "macos"
+        key = base64.b64decode((key_dir / "UpdatePublicKey.txt").read_bytes().strip(), validate=True)
     Ed25519PublicKey.from_public_bytes(key).verify(signature, raw)
     manifest = json.loads(raw)
     if (manifest.get("version") != version or manifest.get("platform") != "windows-x64"

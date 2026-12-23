@@ -97,13 +97,22 @@ class EditorConnection(socketserver.BaseRequestHandler):
                 with channel:
                     channel.settimeout(30)
                     channel.sendall(request)
+                    readers = [peer, channel]
                     while self.server.transport.is_active():
-                        readable, _, _ = select.select([peer, channel], [], [], 30)
+                        readable, _, _ = select.select(readers, [], [], 30)
+                        if not readable and peer not in readers:
+                            return  # Bound the idle wait after a half-close.
                         for source in readable:
                             data = source.recv(64 * 1024)
-                            if not data:
+                            if data:
+                                (channel if source is peer else peer).sendall(data)
+                            elif source is channel:
                                 return
-                            (channel if source is peer else peer).sendall(data)
+                            else:
+                                # EOF on the request side still permits a reply.
+                                # Stop polling this EOF and forward it through SSH.
+                                readers.remove(peer)
+                                channel.shutdown_write()
         except Exception:
             # Browser disconnects and expired VM channels both close just this connection.
             return
