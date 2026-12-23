@@ -45,7 +45,13 @@ class BenefitCatalogTests(unittest.TestCase):
         text = " ".join(row["steps"]) + row["summary"]
         for tool in ("Pi", "Hermes Agent", "OpenCode", "OpenClaw", "Amp", "omp", "fx from Vercel"):
             self.assertIn(tool, text)
-        self.assertIn("待核实", " ".join(row["steps"]))
+        steps, english_steps = " ".join(row["steps"]), " ".join(translated["steps"])
+        self.assertIn("Gemini Helium", steps)
+        self.assertIn("Gemini Helium", english_steps)
+        self.assertIn("每 7 天重新连接", steps)
+        self.assertIn("every 7 days", english_steps)
+        self.assertNotIn("暂无用量仪表", row["eligibility"])
+        self.assertNotIn("no usage meter", translated["eligibility"])
 
     def test_neighbours_state_the_allowance_is_not_shared(self):
         for key in ("ai-studio", "gemini", "antigravity"):
@@ -69,7 +75,7 @@ class BenefitCatalogTests(unittest.TestCase):
             for name in ("id", "title", "provider", "summary", "eligibility", "action_label", "claim_url",
                          "source_url", "checked_on"):
                 self.assertTrue(row.get(name), (row["id"], name))
-            self.assertRegex(row["checked_on"], r"^2026-\d{2}-\d{2}$", row["id"])
+            self.assertRegex(row["checked_on"], r"^20\d{2}-\d{2}-\d{2}$", row["id"])
             for name in ("claim_url", "verification_url", "source_url"):
                 if name in row:
                     self.assertTrue(row[name].startswith("https://"), (row["id"], name))
@@ -100,6 +106,32 @@ class BenefitCatalogTests(unittest.TestCase):
         self.assertTrue(translated["new_headline"])
         # The pilot announcement stays listed until the pilot ends.
         self.assertGreater(self.by_id["third-party-agents"]["expires_on"], row["new_on"])
+
+    def test_perks_added_on_2026_12_23(self):
+        for key in ("student-offer", "antigravity-remote-agents", "gemini-agent", "flow-daily-credits"):
+            row = self.by_id[key]
+            for name in REQUIRED:
+                if name != "verification_url":
+                    self.assertTrue(row.get(name), (key, name))
+            # Open to people without a paid plan, so every plan filter must list them.
+            self.assertTrue(row["independent"], key)
+            for name in ("title", "summary", "eligibility", "action_label", "steps"):
+                self.assertTrue(self.english[key].get(name), (key, name))
+        # App hosting and scheduled automations need a paid plan even though Remote Agents do not.
+        self.assertIn("仅限 Pro 与 Ultra", self.by_id["antigravity-remote-agents"]["eligibility"])
+        self.assertIn("require Pro or Ultra", self.english["antigravity-remote-agents"]["eligibility"])
+
+    def test_student_offer_states_its_deadline_and_renewal(self):
+        row, translated = self.by_id["student-offer"], self.english["student-offer"]
+        self.assertEqual(row["expires_on"], "2026-12-31")
+        self.assertIn("2026-12-31", row["new_headline"])
+        self.assertIn("2026-12-31", translated["new_headline"])
+        self.assertIn("自动按原价续费", " ".join(row["steps"]))
+        self.assertIn("renews automatically", " ".join(translated["steps"]))
+        self.assertTrue(row["expiry_note"] and translated["expiry_note"])
+        for text in (row["new_headline"], row["new_summary"], self.by_id["antigravity-remote-agents"]["new_summary"]):
+            for forbidden in ("——", "—", "--", "「", "」", "『", "』"):
+                self.assertNotIn(forbidden, text)
 
     def test_documented_perk_count_matches_the_catalog(self):
         count = len(self.catalog)

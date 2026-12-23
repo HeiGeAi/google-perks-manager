@@ -185,6 +185,7 @@ main:focus { outline: none; }
 .plan-comparison small, .benefit-values small { color: var(--muted); margin-left: 5px; font-size: 11px; }
 .plan-comparison .quota-unavailable { font-size: 12px; color: var(--muted); }
 .plan-reference-note { border-top: 1px solid var(--line); padding: 10px 24px 13px; color: var(--muted); font-size: 12px; }
+.plan-reference-note time { white-space: nowrap; }
 .benefits-catalog { min-width: 0; }
 .benefit-toolbar {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;

@@ -52,7 +52,7 @@
   "antigravity-carbon": {
     "title": "Gemini 4 Carbon in Antigravity",
     "summary": "Paid Google AI Pro and both Ultra plans include Gemini 4 Carbon in Antigravity.",
-    "eligibility": "Pro free trials usually get Gemini 4 Hydrogen with lower limits, except Pro trials redeemed with an eligible premium device. Check available models and baseline usage in the signed-in Antigravity account.",
+    "eligibility": "Pro free trials default to Gemini Helium, with Gemini 4 Hydrogen also available and lower limits, except Pro trials redeemed with an eligible premium device. Check available models and baseline usage in the signed-in Antigravity account.",
     "action_label": "Open Antigravity",
     "plan_values": {
       "pro": "Paid plans",
@@ -60,18 +60,31 @@
       "ultra-20x": "Included"
     }
   },
+  "antigravity-remote-agents": {
+    "title": "Antigravity Remote Agents",
+    "summary": "Run Antigravity tasks in a Google-managed cloud environment that keeps working after you close your computer. Available on free accounts and every paid plan.",
+    "eligibility": "Ages 18+ with a personal Google Account. Check the available allowance in the signed-in Antigravity account. Scheduled automations and app hosting require Pro or Ultra.",
+    "action_label": "Open Antigravity on the web",
+    "steps": [
+      "Sign in to Antigravity on the web with a personal Google Account and enter a task, or create a project and connect GitHub repositories or Google Drive files.",
+      "In the desktop app, switch the runtime from This Computer to Remote. The mobile app and CLI also support it.",
+      "On Pro and Ultra, remote agents can publish web apps to Google Cloud Run. Eligible accounts can host up to 10 apps at no cost without a credit card. Google Cloud confirms region and account eligibility."
+    ],
+    "new_headline": "Perk update: Remote Agents, Gemini agent and daily Flow credits",
+    "new_summary": "Antigravity Remote Agents are now open to every personal account, including free ones. The catalog adds two more free perks: Gemini agent and 50 daily Flow credits. Ultra third-party coding tools can now show the remaining allowance and add Gemini Helium. Checked against Google's official pages on 2026-12-23."
+  },
   "third-party-agents": {
     "title": "Ultra third-party coding tool allowance (pilot)",
     "summary": "Sign in with Google AI Ultra inside 7 third-party coding tools: Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi, to use Gemini models. It is a separate monthly pool shared by all models and tools.",
-    "eligibility": "Individual Ultra (5x and 20x) subscribers and family group managers on a personal @gmail.com account only. Pro, Plus, family members, Workspace, Education and Ultra for Business are not eligible. Google has not published the monthly allowance; it only calls it a small monthly bucket (Logan Kilpatrick). One community report on Ultra 5x measured roughly 100 USD equivalent, used up in hours by heavy reasoning models with poor cache hits (unconfirmed, for reference only). There is no usage meter yet; you find the limit when a 429 appears.",
-    "action_label": "Read the official notice",
+    "eligibility": "Individual Ultra (5x and 20x) subscribers and family group managers on a personal @gmail.com account only. Pro, Plus, family members, Workspace, Education and Ultra for Business are not eligible. Google has not published the monthly allowance; it only calls it a small monthly bucket (Logan Kilpatrick). One community report on Ultra 5x measured roughly 100 USD equivalent, used up in hours by heavy reasoning models with poor cache hits (unconfirmed, for reference only). Eligible tools can show the remaining monthly allowance and usage by model. A 429 appears when it runs out.",
+    "action_label": "Read the official guide",
     "steps": [
       "Confirm the account: a personal @gmail.com account with an Ultra subscription, or the family group manager. Pro and family members do not get this channel.",
       "Open the model provider settings of the tool (for example Pi, Hermes Agent or OpenCode), choose the Google AI Ultra plan and sign in with that account.",
-      "Models: Gemini 4 Neon, Carbon, Hydrogen and Gemini 3.5 Flash-Lite. All models and tools share one monthly pool.",
+      "Models: Gemini Helium, Neon, Carbon, Hydrogen and Gemini 3.5 Flash-Lite. All models and tools share one monthly pool. To see what is left, try /usage or /status in terminal tools, and update the tool if no usage appears.",
       "When the pool runs out, switch to a Gemini API key or use the monthly API credit included with Ultra. The pilot ends on 2027-01-09, after which you also need an API key unless Google extends it.",
       "Risk: use the official sign-in only. Reusing an Antigravity login or connecting tools through unofficial plugins violates the Antigravity terms of service and may permanently remove your access. The grant covers inference only and does not read Gmail, Drive, Chat, Gemini app conversations, Cloud Billing or API keys.",
-      "Data terms (Google's own guide): requests on this channel fall under the Gemini API free-tier (unpaid services) terms, so prompts, code and replies may be logged and used to improve and train Google models. Use a paid Gemini API key for commercial or sensitive code. Unverified (single media source): the login may need /login again every 7 days and is bound to the machine. The channel does not support Google Search grounding, Deep Research, File Search, image generation or text-to-speech; these return 400, 403 or a zero-quota 429."
+      "Data terms (Google's own guide): requests on this channel fall under the Gemini API free-tier (unpaid services) terms, so prompts, code and replies may be logged and used to improve and train Google models. Use a paid Gemini API key for commercial or sensitive code. Google requires reconnecting every 7 days, and each connection is bound to the machine that started it, so copied credential files do not work elsewhere. The channel does not support Google Search grounding, Deep Research, File Search, image generation or text-to-speech; these return 400, 403 or a zero-quota 429."
     ],
     "comparison": "Third-party coding tool allowance (pilot)",
     "plan_values": {
@@ -80,7 +93,7 @@
       "ultra-20x": "Separate monthly pool"
     },
     "quota_note": "A separate monthly allowance. Google says it has no effect on existing Antigravity, Gemini app or Google AI Studio allowances.",
-    "expiry_note": "A 30-day pilot ending 2027-01-09, possibly extended. Afterwards use a Gemini API key or the API credit included with Ultra.",
+    "expiry_note": "A 30-day pilot ending 2027-01-09. Google has not announced an extension. Afterwards use a Gemini API key or the API credit included with Ultra.",
     "new_headline": "New: separate Ultra allowance in Pi and 6 more tools",
     "new_summary": "Sign in with Google AI Ultra inside Pi, Hermes Agent, OpenCode, Amp, omp, OpenClaw or fx to get a separate monthly allowance. Google confirms it does not use your Antigravity, Gemini app or AI Studio allowances. Individual Ultra 5x and 20x only; pilot ends 2027-01-09."
   },
@@ -94,6 +107,17 @@
     "steps": [
       "Open Flow with the selected account and check the plan and remaining allowance.",
       "Review the credit balance and activity on Google One's AI credits page."
+    ]
+  },
+  "flow-daily-credits": {
+    "title": "Free daily Flow credits",
+    "summary": "Get 50 Google Flow credits per day, with or without a subscription, to generate videos.",
+    "eligibility": "Ages 18+ in a region where Flow is available. Subscribers get these on top of monthly plan credits. Unused daily credits do not roll over. During peak hours, roughly 2 PM to 5 PM UTC, accounts without a subscription may not be able to generate videos.",
+    "action_label": "Open Flow",
+    "steps": [
+      "Sign in to Flow and select your profile picture at the top right to see the remaining credits.",
+      "After your first generation of the day, the next 50 credits become available the following day.",
+      "Typical cost: Omni Flash 1.2 uses 3 credits per second at 720p, or 30 credits for 10 seconds, and 1 credit per second at 360p. Check the cost Flow shows before you submit."
     ]
   },
   "flow-low-priority": {
@@ -154,8 +178,8 @@
       "pro": "Pro baseline"
     },
     "steps": [
-      "Switch to the subscription account and check the models and features available in Gemini.",
-      "In Gemini, check your account for Deep Research, Gemini Live, video and music generation, and available models and limits. Daily Brief is currently US only."
+      "Switch to the subscription account and check the models and features available in Gemini. Pro can select Helium and Neon. Ultra can also select Carbon.",
+      "In Gemini, check your account for Deep Research, Gemini Live, video and music generation, and available models and limits. Daily Brief is currently US only and is moving into Gemini agent."
     ],
     "comparison": "Gemini app allowance"
   },
@@ -430,6 +454,22 @@
       "Sign in to Google Skills with the same Google account and check your learning credit balance."
     ]
   },
+  "student-offer": {
+    "title": "12 months free for students",
+    "summary": "Verified higher education students can get a Google AI plan at no charge for 12 months. US students get Pro. Other supported regions generally get Plus.",
+    "eligibility": "Ages 18+. You must be enrolled at a higher education institution, pass SheerID verification yourself, and use a personal Google Account with a payment method. Hong Kong, Macau and Tunisia are excluded. One claim per student. Family group members and accounts billed through a third-party partner must leave or cancel that plan first.",
+    "action_label": "Redeem on Google",
+    "steps": [
+      "Open the student offer page with the personal Gmail account that will hold the plan and choose the free 12-month offer. Google shows the offer as ended in some regions, so rely on what your account shows.",
+      "Submit your own proof of enrollment to SheerID and stay on the same Google Account throughout. Contact SheerID if your documents fail 3 times.",
+      "Add a payment method and finish sign-up, then check the plan name and the offer end date in Google One settings.",
+      "The plan renews automatically at the regular price. Cancel before the offer period ends if you do not want to continue.",
+      "During the free period, Pro excludes YouTube Premium Lite and Colab member compute units, and you cannot add Google Home Premium, Google Health Premium or 10 TB storage."
+    ],
+    "expiry_note": "You cannot redeem it after that date. Plans already activated keep their full 12 months.",
+    "new_headline": "Students: 12 months free, redeem by 2026-12-31",
+    "new_summary": "US higher education students can get Google AI Pro at no charge. Other supported regions generally get Google AI Plus. Requires SheerID enrollment verification and a payment method, and renews automatically. Your account page shows which offer applies."
+  },
   "developer-lab-credits": {
     "title": "Developer codelab and event credits",
     "summary": "Eligible codelabs and developer events can offer small credits to try the services featured in the activity.",
@@ -454,6 +494,16 @@
       "ultra-5x": "Higher",
       "ultra-20x": "Highest"
     }
+  },
+  "gemini-agent": {
+    "title": "Gemini agent",
+    "summary": "Hand off tasks in one ongoing conversation. Gemini works in the background and flags changes such as schedule conflicts or flight delays. Currently free of charge.",
+    "eligibility": "US, Canada, Australia and South Korea only, rolling out gradually. Ages 18+ with a personal account, Gemini History and tasks turned on, and Google Workspace connected. Some features, such as purchases, are US only.",
+    "action_label": "Open Gemini",
+    "steps": [
+      "Open Agent in the sidebar of Gemini on the web, mobile or desktop and finish the one-time setup. If Agent is missing, your account does not have access yet.",
+      "Gemini asks for permission before it sends email, changes calendar events or acts on websites. You can revoke Always allow in settings at any time."
+    ]
   },
   "google-pics": {
     "title": "Google Pics",

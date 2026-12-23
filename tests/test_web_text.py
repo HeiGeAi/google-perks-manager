@@ -57,12 +57,13 @@ class ServiceTextTests(unittest.TestCase):
                 found.extend(f"{script.name}:{number}" for text in chinese if text not in legacy)
         self.assertEqual(found, [])
 
-    def test_whats_new_lists_every_recent_update_newest_first(self):
+    def render_perks(self, expression, today, language="zh-CN"):
+        """Evaluate a web/benefits.js expression against the shipped catalog on a fixed date."""
         node = shutil.which("node")
         if not node:
             self.skipTest("Node.js is not installed")
         script = (
-            "const RealDate = Date; const fixed = RealDate.parse('2026-12-18T12:00:00Z');\n"
+            f"const RealDate = Date; const fixed = RealDate.parse('{today}T12:00:00Z');\n"
             "globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.length ? a : [fixed])); }"
             " static now() { return fixed; } };\n"
             "const appInfo = { effectiveLanguage: process.argv[2] };\n"
@@ -72,24 +73,44 @@ class ServiceTextTests(unittest.TestCase):
             + "\nconst catalog = JSON.parse(require('fs').readFileSync(process.argv[1], 'utf8'));"
             + "\nconst english = JSON.parse(require('fs').readFileSync(process.argv[3], 'utf8'));"
             + "\nbenefitEnglish = english;"
-            + "\nprocess.stdout.write(renderWhatsNew(catalog.map(localizedBenefit)));"
+            + f"\nprocess.stdout.write({expression});"
         )
+        result = subprocess.run(
+            [node, "-e", script, str(ROOT / "benefits.json"), language, str(ROOT / "web" / "benefits.en.json")],
+            capture_output=True, text=True, encoding="utf-8", timeout=30, check=True)
+        return result.stdout
+
+    def test_whats_new_lists_every_recent_update_newest_first(self):
         catalog = json.loads((ROOT / "benefits.json").read_text(encoding="utf-8"))
         english = json.loads((ROOT / "web" / "benefits.en.json").read_text(encoding="utf-8"))
         rows = {row["id"]: row for row in catalog}
-        for language, headlines in (
-            ("zh-CN", [rows["pillowfort"]["new_headline"], rows["third-party-agents"]["new_headline"]]),
-            ("en", [english["pillowfort"]["new_headline"], english["third-party-agents"]["new_headline"]]),
-        ):
-            result = subprocess.run(
-                [node, "-e", script, str(ROOT / "benefits.json"), language, str(ROOT / "web" / "benefits.en.json")],
-                capture_output=True, text=True, encoding="utf-8", timeout=30, check=True)
-            html = result.stdout
-            positions = [html.find(headline) for headline in headlines]
+        order = ("student-offer", "antigravity-remote-agents", "pillowfort", "third-party-agents")
+        for language, source in (("zh-CN", rows), ("en", english)):
+            html = self.render_perks("renderWhatsNew(catalog.map(localizedBenefit))", "2026-12-23", language)
+            positions = [html.find(source[key]["new_headline"]) for key in order]
             self.assertTrue(all(position >= 0 for position in positions), (language, positions))
-            self.assertLess(positions[0], positions[1], language)
-            self.assertIn('datetime="2026-12-18"', html)
-            self.assertIn('datetime="2026-12-10"', html)
+            self.assertEqual(positions, sorted(positions), language)
+            for date in ("2026-12-23", "2026-12-18", "2026-12-10"):
+                self.assertIn(f'datetime="{date}"', html)
+
+    def test_student_offer_leaves_whats_new_after_its_deadline(self):
+        headline = next(row["new_headline"] for row in json.loads((ROOT / "benefits.json").read_text(encoding="utf-8"))
+                        if row["id"] == "student-offer")
+        news = "renderWhatsNew(catalog.map(localizedBenefit))"
+        notice = "renderQuotaNotice(localizedBenefit(catalog.find(item => item.id === 'student-offer')))"
+        self.assertIn(headline, self.render_perks(news, "2026-12-31"))
+        self.assertIn("兑换截止", self.render_perks(notice, "2026-12-31"))
+        self.assertIn("Redeem by", self.render_perks(notice, "2026-12-31", "en"))
+        self.assertNotIn(headline, self.render_perks(news, "2027-01-01"))
+        self.assertIn("兑换已截止", self.render_perks(notice, "2027-01-01"))
+        self.assertIn("Redemption closed", self.render_perks(notice, "2027-01-01", "en"))
+
+    def test_pilot_and_undated_perks_keep_their_notices(self):
+        pilot = "renderQuotaNotice(localizedBenefit(catalog.find(item => item.id === 'third-party-agents')))"
+        self.assertIn("试点到期日", self.render_perks(pilot, "2026-12-23"))
+        self.assertIn("试点期已过", self.render_perks(pilot, "2027-01-10"))
+        undated = "renderQuotaNotice(catalog.find(item => item.id === 'flow'))"
+        self.assertEqual(self.render_perks(undated, "2026-12-23"), "")
 
     def test_composed_messages_translate_in_english(self):
         node = shutil.which("node")

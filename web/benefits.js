@@ -122,7 +122,7 @@ function renderPlanComparison(catalog, filter) {
       <thead><tr><th scope="col">${t("权益项目", "Perk")}</th>${headers}</tr></thead>
       <tbody>${rows}</tbody>
     </table>
-    <p class="plan-reference-note">${t("地区、订阅状态和实际额度以 Google 账号显示为准。", "Check your Google account for regional availability, subscription eligibility and actual allowances.")}${lastChecked ? ` ${t("核对日期", "Checked")} <time datetime="${escapeHtml(lastChecked)}">${escapeHtml(lastChecked)}</time>${latestUpdate && latestUpdate !== lastChecked ? ` · ${t("最近更新", "Latest update")} <time datetime="${escapeHtml(latestUpdate)}">${escapeHtml(latestUpdate)}</time>` : ""}` : ""}</p>
+    <p class="plan-reference-note">${t("地区、订阅状态和实际额度以 Google 账号显示为准。", "Check your Google account for regional availability, subscription eligibility and actual allowances.")}${t("请使用与所在地区一致的付款资料订阅。2026-12-22 起，有用户反馈跨区订阅被取消并退款。", " Subscribe with a payment profile that matches where you live. Since 2026-12-22, some users report that cross-region subscriptions were cancelled and refunded.")}${lastChecked ? ` ${t("核对日期", "Checked")} <time datetime="${escapeHtml(lastChecked)}">${escapeHtml(lastChecked)}</time>${latestUpdate && latestUpdate !== lastChecked ? ` · ${t("最近更新", "Latest update")} <time datetime="${escapeHtml(latestUpdate)}">${escapeHtml(latestUpdate)}</time>` : ""}` : ""}</p>
   </section>`;
 }
 function renderBenefitValues(benefit, filter) {
@@ -147,11 +147,14 @@ function renderBenefitValues(benefit, filter) {
 }
 
 function renderQuotaNotice(benefit) {
-  if (!benefit.independent_quota) return "";
+  if (!benefit.independent_quota && !benefit.expires_on) return "";
   const expires = /^\d{4}-\d{2}-\d{2}$/.test(benefit.expires_on || "") ? benefit.expires_on : "";
   const ended = expires && expires < new Date().toISOString().slice(0, 10);
+  const label = benefit.independent_quota
+    ? (ended ? t("试点期已过", "Pilot period has passed") : t("试点到期日", "Pilot ends"))
+    : (ended ? t("兑换已截止", "Redemption closed") : t("兑换截止", "Redeem by"));
   const expiry = expires
-    ? `<p><strong>${ended ? t("试点期已过", "Pilot period has passed") : t("试点到期日", "Pilot ends")}</strong> <time datetime="${escapeHtml(expires)}">${escapeHtml(expires)}</time>${benefit.expiry_note ? " · " + escapeHtml(benefit.expiry_note) : ""}</p>` : "";
+    ? `<p><strong>${label}</strong> <time datetime="${escapeHtml(expires)}">${escapeHtml(expires)}</time>${benefit.expiry_note ? " · " + escapeHtml(benefit.expiry_note) : ""}</p>` : "";
   return `<div class="quota-notice" role="note">${benefit.quota_note ? `<p>${escapeHtml(benefit.quota_note)}</p>` : ""}${expiry}</div>`;
 }
 function renderBenefitCard(benefit, profile, filter) {

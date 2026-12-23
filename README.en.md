@@ -1,15 +1,15 @@
 # Google Perks Manager | 谷歌羊毛管理器
 
-[![Release](https://img.shields.io/badge/release-v0.10.6-2563eb.svg)](https://github.com/HeiGeAi/google-perks-manager/releases/latest)
+[![Release](https://img.shields.io/badge/release-v0.10.7-2563eb.svg)](https://github.com/HeiGeAi/google-perks-manager/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-macOS%2014%2B%20%7C%20Windows%2010%2F11-0f172a.svg)](#installation-and-updates)
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Agent CLI](https://img.shields.io/badge/agent-CLI%20ready-d97706.svg)](#connect-an-ai-agent)
 
-[简体中文](README.md) · [Latest Releases](https://github.com/HeiGeAi/google-perks-manager/releases/latest) · [42 Official Perks Reference](#42-official-google-perks-reference) · [Installation](#installation-and-updates) · [Live Tests & Screenshots](#live-tests-and-screenshots) · [FAQ](#frequently-asked-questions-faq) · [llms.txt](llms.txt)
+[简体中文](README.md) · [Latest Releases](https://github.com/HeiGeAi/google-perks-manager/releases/latest) · [46 Official Perks Reference](#46-official-google-perks-reference) · [Installation](#installation-and-updates) · [Live Tests & Screenshots](#live-tests-and-screenshots) · [FAQ](#frequently-asked-questions-faq) · [llms.txt](llms.txt)
 
-**Google Perks Manager (谷歌羊毛管理器)** is a source-available, local-first desktop app by [HeiGeAi](https://github.com/HeiGeAi) for macOS (Apple silicon) and Windows x64. Original code on this branch uses [MITNC-1.0](LICENSE). The v0.10.6 release retains its MIT license.
+**Google Perks Manager (谷歌羊毛管理器)** is a source-available, local-first desktop app by [HeiGeAi](https://github.com/HeiGeAi) for macOS (Apple silicon) and Windows x64. Original code uses [MITNC-1.0](LICENSE) starting with v0.10.7. Releases up to v0.10.6 retain their MIT license.
 Built for developers, AI media creators, and multi-account users subscribed to Google One (Google AI Pro, Ultra 5x, Ultra 20x), student offers, or the Google Developer Program.
-It catalogs 42 official Google benefits with direct claim and verification links (including up to $100/month in Google Cloud credits, up to 2,000 Colab compute units, Gemini and Antigravity higher quotas, Flow video credits, and YouTube memberships) while isolating per-account Colab GPUs (A100, H100, G4, L4) for one-click private ComfyUI, MiniMax H3 video, and Breeze TTS 2 voiceover workflows.
+It catalogs 46 official Google benefits with direct claim and verification links (including up to $100/month in Google Cloud credits, up to 2,000 Colab compute units, Gemini and Antigravity higher quotas, Flow video credits, and YouTube memberships) while isolating per-account Colab GPUs (A100, H100, G4, L4) for one-click private ComfyUI, MiniMax H3 video, and Breeze TTS 2 voiceover workflows.
 
 ## Project Facts
 
@@ -18,7 +18,7 @@ It catalogs 42 official Google benefits with direct claim and verification links
 | Project Name | Google Perks Manager (`谷歌羊毛管理器`) |
 | Repository | [HeiGeAi/google-perks-manager](https://github.com/HeiGeAi/google-perks-manager) |
 | Author & Maintainer | [HeiGeAi](https://github.com/HeiGeAi) (Ask Heige, [heigeai.com](https://www.heigeai.com/)) |
-| Latest Version | `v0.10.6` ([Download from GitHub Releases](https://github.com/HeiGeAi/google-perks-manager/releases/latest)) |
+| Latest Version | `v0.10.7` ([Download from GitHub Releases](https://github.com/HeiGeAi/google-perks-manager/releases/latest)) |
 | Supported Platforms | macOS 14.0 or newer (Apple silicon arm64), Windows 10 / 11 x64 (build 19041 or later) |
 | UI Languages | English, Simplified Chinese (follows system language by default) |
 | License | Original app source under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) (third-party dependencies and model weights retain their own licenses) |
@@ -31,14 +31,14 @@ Google One AI plans (Google AI Pro and Google AI Ultra) and the Google Developer
 | Module | Key Capabilities |
 |---|---|
 | Isolated Multi-Account Profiles | Connect multiple Google accounts via official `google-colab-cli` authorization or a local desktop OAuth client, label accounts clearly, and keep credentials isolated per profile. |
-| 42 Official Google Perks Catalog | Compare Google AI Pro, Ultra 5x, Ultra 20x, and standalone developer or trial offers side by side, open official Google claim and verification pages, and record verified statuses locally per account. |
+| 46 Official Google Perks Catalog | Compare Google AI Pro, Ultra 5x, Ultra 20x, and standalone developer or trial offers side by side, open official Google claim and verification pages, and record verified statuses locally per account. |
 | Colab Compute & Runtime Manager | Monitor live Colab compute unit (CU) balances, hourly burn rates, and active instances per account; launch and release CPU, T4, L4, A100, H100, G4 GPUs, and V5E1 / V6E1 TPUs (including high-RAM profiles). |
 | One-Click AI Deployment & Studio | Provision private ComfyUI, MiniMax H3 (text/image-to-video with audio), Wan2.2 TI2V 5B, Breeze TTS 2 voiceover, or Qwen3 0.6B on Colab; retrieve verified outputs locally and block accidental runtime release before outputs are saved. |
 | Google Drive Archiving & Agent CLI | Archive local outputs by project into Google Drive for desktop sync folders, and expose a local `GoogleManagerService --agent` CLI for Claude Code, Antigravity, OpenClaw, Hermes, or Cursor. |
 
-## 42 Official Google Perks Reference
+## 46 Official Google Perks Reference
 
-The comparison table below summarizes key tiered benefits from `benefits.json` (standard paid plans, checked on 2026-12-18). Actual regional availability, plan manager rules, and live allowances are determined by Google on your account pages.
+The comparison table below summarizes key tiered benefits from `benefits.json` (standard paid plans, checked on 2026-12-23). Actual regional availability, plan manager rules, and live allowances are determined by Google on your account pages.
 
 | Perk | Google AI Pro | Google AI Ultra 5x | Google AI Ultra 20x | Provider |
 |---|---|---|---|---|
@@ -58,8 +58,9 @@ The comparison table below summarizes key tiered benefits from `benefits.json` (
 
 In addition to tiered plan perks, the built-in catalog covers:
 
-- **Standalone Free & Developer Perks (no paid Google One plan required)**: Google Cloud Free Trial (**$300** in credit for up to 90 days for eligible new customers), Google Skills learning credits (**35 credits/month** via the free Google Developer Program standard tier + Google Cloud Innovators), Google Codelabs and developer event trial credits, and account-specific Google One member offers.
+- **Standalone Free & Developer Perks (no paid Google One plan required)**: Google Cloud Free Trial (**$300** in credit for up to 90 days for eligible new customers), Google Skills learning credits (**35 credits/month** via the free Google Developer Program standard tier + Google Cloud Innovators), Google Codelabs and developer event trial credits, **50 free Google Flow credits per day**, Antigravity Remote Agents, Gemini agent (US, CA, AU, KR), and account-specific Google One member offers.
 - **Additional Google AI & Workspace Perks**: Google AI Studio expanded web quotas, Gemini in Android Studio, Gemini scheduled and multi-step Tasks, Google Search AI Mode, Chrome Auto Browse, Gemini in Gmail / Docs / Vids, Google Pics canvas generation, Gmail AI Inbox, Workspace Live voice, Google Photos Remix and Veo photo-to-video quotas, Gemini in Google Earth, Google Meet premium calls (up to 100 participants / 24 hours), Google Calendar premium appointment scheduling, Google Home Premium, Google Health Premium, Google Finance Deep Search, Dreambeans, Google TV Create Hub, and the Pillowfort and Google Playground game creation tools.
+- **12 Months Free for Students (redeem by 2026-12-31)**: US higher education students can get Google AI Pro, and other supported regions generally get Google AI Plus. Requires your own SheerID enrollment verification and a payment method, and renews automatically. Your account page shows which offer applies. See [Google's official terms](https://one.google.com/offer/studentoffer8?hl=en).
 - **Student Offers & Trial Restrictions**: Free trials exclude YouTube Premium Lite and enforce separate Colab compute limits. Eligible regions also offer a dedicated Google AI Pro student offer or student bundle, with direct official help links inside the app.
 
 ## Live Tests and Screenshots
@@ -149,7 +150,7 @@ Select **Save to Drive** on any completed item in Studio. Sign in to the target 
 
 ## Connect an AI Agent
 
-Choose **Connect an Agent** in the sidebar to copy a ready-to-run prompt containing your local executable path, then paste it into a terminal-capable AI agent on the same computer (Claude Code, Antigravity, OpenClaw, Hermes, Cursor, etc.). The local CLI exposes the 42-perk catalog, official claim URLs, per-account connection state, verified CU balances, active jobs, and local output paths.
+Choose **Connect an Agent** in the sidebar to copy a ready-to-run prompt containing your local executable path, then paste it into a terminal-capable AI agent on the same computer (Claude Code, Antigravity, OpenClaw, Hermes, Cursor, etc.). The local CLI exposes the 46-perk catalog, official claim URLs, per-account connection state, verified CU balances, active jobs, and local output paths.
 
 macOS terminal example:
 
@@ -174,7 +175,7 @@ Account consent and perk redemption always take place on Google's official pages
 ## Frequently Asked Questions (FAQ)
 
 ### 1. How can I get Gemini Advanced or Google AI Pro for free or at a student discount?
-Eligible university students can apply through Google's official **Google AI Pro Student Offer**, and eligible new subscribers may see official Google One trial offers. Note that free trials exclude YouTube Premium Lite and carry separate Colab compute unit restrictions compared to paid plans. Open the **Perks** tab in Google Perks Manager to access Google's official student offer and trial restriction help pages directly.
+Eligible university students can apply through Google's official student offers, which include 12 months free: Google AI Pro in the US and generally Google AI Plus in other supported regions, redeemed by 2026-12-31 with SheerID enrollment verification. Eligible new subscribers may see official Google One trial offers. Note that free trials exclude YouTube Premium Lite and carry separate Colab compute unit restrictions compared to paid plans. Open the **Perks** tab in Google Perks Manager to access Google's official student offer and trial restriction help pages directly.
 
 ### 2. How do I claim all Google One (Google AI Pro and Ultra) benefits without missing hidden perks?
 Paid Google AI Pro and Ultra subscribers most frequently overlook four high-value benefits: monthly Google Cloud credits via the Google Developer Program ($10, $40, or $100/month), monthly Colab GPU compute units (200, 1,000, or 2,000 CU/month), monthly Google Flow video credits (1,000 to 25,000/month) plus Flow Music credits (10,000 to 30,000/month), and bundled YouTube Premium Lite or YouTube Premium Family memberships. Filter by your plan tier in Google Perks Manager to open each official Google claim URL, verify activation, and log your status per account.
@@ -183,7 +184,7 @@ Paid Google AI Pro and Ultra subscribers most frequently overlook four high-valu
 Sign in with your paid subscription Google account at `https://me.developers.google.com/benefits`, open the **Google Cloud credits** card, choose an eligible Cloud Billing account, and click **Apply** (optionally enable *Always use this billing account* for automatic monthly renewal on your activation anniversary). Verify the applied credit and expiration date at `https://console.cloud.google.com/billing`.
 
 ### 4. What free Google Cloud or developer credits are available without a paid Google One subscription?
-Several catalog items have standalone eligibility (`independent: true`) and do not require a paid Google One plan: eligible new Google Cloud customers can apply for the **$300 free trial credit** (valid up to 90 days), members of the free **Google Developer Program** standard tier who join Google Cloud Innovators can receive **35 Google Skills learning credits per month**, and eligible Google Codelabs or developer events grant lab trial credits.
+Several catalog items have standalone eligibility (`independent: true`) and do not require a paid Google One plan: eligible new Google Cloud customers can apply for the **$300 free trial credit** (valid up to 90 days), members of the free **Google Developer Program** standard tier who join Google Cloud Innovators can receive **35 Google Skills learning credits per month**, and eligible Google Codelabs or developer events grant lab trial credits. You can also use 50 Google Flow credits per day, Antigravity Remote Agents, and Gemini agent (US, Canada, Australia and South Korea) without a subscription.
 
 ### 5. How can I manage Google Colab compute units (CU) across multiple Google accounts without browser session conflicts?
 Add each Google account as a named profile in **Accounts** and authorize it via official `google-colab-cli` or a local desktop OAuth client. Google Perks Manager stores tokens per profile on your computer so you can inspect live CU balances, hourly burn rates, and running GPUs for each account without signing in and out of shared browser tabs.
@@ -195,7 +196,7 @@ Select a connected account with available compute units, open **Colab > Start in
 Yes. Official signed builds support **macOS 14.0+ on Apple silicon (`arm64`)** and **Windows 10 / 11 (`x64`, build 19041+)**. All account tokens and local outputs stay on your machine under `~/Library/Application Support/谷歌管理器` on macOS and `%LOCALAPPDATA%\HeiGeAi\GooglePerksManager` on Windows (customizable via `GOOGLE_MANAGER_DATA_DIR`), with no third-party cloud backend.
 
 ### 8. Is Google Perks Manager compliant with Google Terms of Service, and is my account safe?
-Google Perks Manager is strictly a local catalog of official Google benefit links combined with a desktop client built on official `google-colab-cli` and Google OAuth workflows. It contains no region-bypass tricks, fake student verification, automated trial abuse, multi-account farming scripts, or unauthorized Colab keep-alive hacks. Every subscription, consent, and redemption happens directly on Google's official websites under Google's terms.
+Google Perks Manager is strictly a local catalog of official Google benefit links combined with a desktop client built on official `google-colab-cli` and Google OAuth workflows. It contains no region-bypass tricks, fake student verification, automated trial abuse, multi-account farming scripts, or unauthorized Colab keep-alive hacks. Every subscription, consent, and redemption happens directly on Google's official websites under Google's terms. Subscribe with a payment profile that matches where you live: since 2026-12-22, some users report that cross-region Google AI Pro subscriptions were cancelled and refunded, and Google has not published an explanation.
 
 ## Compliance and Licensing
 
@@ -229,7 +230,7 @@ python -B -m unittest discover -s tests
 Maintainers package signed cross-platform release manifests using Python 3.11+, OpenSSL 3, and a local Ed25519 private key stored outside the repository (`macos/UpdatePublicKey.txt` is embedded for client verification):
 
 ```bash
-python3 scripts/prepare_release.py --output dist/release-v0.10.6 \
+python3 scripts/prepare_release.py --output dist/release-v0.10.7 \
   --windows-installer dist/GooglePerksManager-Windows-x64-Setup.exe \
   --openssl "$(brew --prefix openssl@3)/bin/openssl" \
   --signing-key "/absolute/path/to/release-ed25519.pem"

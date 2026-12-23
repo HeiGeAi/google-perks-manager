@@ -9,7 +9,7 @@
     "claim_url": "https://me.developers.google.com/benefits",
     "verification_url": "https://console.cloud.google.com/billing",
     "source_url": "https://developers.google.com/profile/help/benefits?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用当前选中的订阅账号进入权益页，打开 Google Cloud credits 卡片。",
       "选择要接收抵用金的结算账号，核对账号名称，再点 Apply。",
@@ -34,7 +34,7 @@
     "claim_url": "https://console.cloud.google.com/freetrial",
     "verification_url": "https://console.cloud.google.com/billing",
     "source_url": "https://docs.cloud.google.com/free/docs/free-cloud-features",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在 Google 官方页查看试用资格和结算条件。",
       "在 Cloud Billing 核对试用账号及抵用金的金额和到期时间。"
@@ -51,12 +51,37 @@
     "claim_url": "https://developers.google.com/profile/u/me/my-community",
     "verification_url": "https://www.skills.google/",
     "source_url": "https://developers.google.com/profile/help/benefits?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "登录 Google Developer Program，打开 My Communities & Programs，加入 Google Cloud Innovators。",
       "使用同一个 Google 账号登录 Google Skills，查看学习点余额。"
     ],
     "independent": true
+  },
+  {
+    "id": "student-offer",
+    "title": "学生免费 12 个月套餐",
+    "provider": "Google One",
+    "summary": "高校学生通过认证后，可免费使用 12 个月 Google AI 套餐。美国学生领 Pro，其他支持地区一般领 Plus。",
+    "eligibility": "需年满 18 岁，本人为高等院校在读学生并通过 SheerID 认证，使用个人 Google 账号并绑定付款方式。香港、澳门和突尼斯不参加。每名学生限领一次。家庭组成员、通过第三方合作方订阅的账号，需先退出或取消原方案。",
+    "action_label": "去 Google 领取",
+    "claim_url": "https://one.google.com/ai-student",
+    "verification_url": "https://one.google.com/settings",
+    "source_url": "https://one.google.com/offer/studentoffer8?hl=en",
+    "checked_on": "2026-12-23",
+    "steps": [
+      "用要领取的个人 Gmail 账号打开学生优惠页，选择免费 12 个月方案。部分地区的 Google 页面显示活动已结束，以该账号看到的方案为准。",
+      "按提示在 SheerID 提交本人的在读证明，全程使用同一个 Google 账号。材料连续 3 次未通过时，需联系 SheerID 处理。",
+      "绑定付款方式并完成开通，再到 Google One 设置核对方案名称和优惠结束日期。",
+      "到期会自动按原价续费。不打算续订时，请在优惠期结束前取消。",
+      "免费期内的 Pro 不含 YouTube Premium Lite 和 Colab 会员算力，也不能加购 Google Home Premium、Google Health Premium 或 10 TB 存储。"
+    ],
+    "independent": true,
+    "expires_on": "2026-12-31",
+    "expiry_note": "逾期不能再兑换，已开通的 12 个月照常使用。",
+    "new_on": "2026-12-23",
+    "new_headline": "学生免费 12 个月，2026-12-31 前兑换",
+    "new_summary": "美国高校学生可免费领 Google AI Pro，其他支持地区一般为 Google AI Plus。需通过 SheerID 在读认证并绑定付款方式，到期自动续费。实际可领方案以账号页面为准。"
   },
   {
     "id": "developer-lab-credits",
@@ -68,7 +93,7 @@
     "claim_url": "https://codelabs.developers.google.com/",
     "verification_url": "https://me.developers.google.com/benefits",
     "source_url": "https://developers.google.com/profile/help/benefits?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "使用已加入 Google Developer Program 的个人账号打开对应实验或活动，查看试用点入口。",
       "在活动时限内按页面指引领取，在该活动或开发者福利页核对状态。"
@@ -85,7 +110,7 @@
     "claim_url": "https://colab.research.google.com/",
     "verification_url": "https://colab.research.google.com/",
     "source_url": "https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用订阅的 Google 账号打开 Colab，核对登录邮箱。",
       "在谷歌管理器连接该账号并刷新，查看实时 CU、费率和正在运行的实例。"
@@ -108,7 +133,7 @@
     "claim_url": "https://one.google.com/benefits",
     "verification_url": "https://www.youtube.com/paid_memberships",
     "source_url": "https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用订阅账号打开 Google One 福利页，查看 YouTube 会员档位。",
       "Pro 的 Lite 符合条件时自动生效。免费试用转为付费后才会核对资格，已单独购买 YouTube 会员的账号需先查看当前订阅。",
@@ -132,7 +157,7 @@
     "claim_url": "https://store.google.com/",
     "verification_url": "https://store.google.com/account",
     "source_url": "https://support.google.com/googleone/answer/9003266?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用购买 Google One 套餐的账号登录 Google Store，结账时查看预计返还的购物金。",
       "订单发货后到 Google Store 账号页核对余额。发放时需保持套餐管理员资格。"
@@ -155,7 +180,7 @@
     "claim_url": "https://antigravity.google/",
     "verification_url": "https://one.google.com/ai/credits",
     "source_url": "https://antigravity.google/blog/changes-to-antigravity-plans",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "使用对应订阅账号登录 Antigravity。",
       "在工具中核对可用模型和配额。在 Google One 查看额外的 AI 积分记录。"
@@ -173,11 +198,11 @@
     "title": "Antigravity 的 Gemini 4 Carbon",
     "provider": "Google Antigravity",
     "summary": "付费 Google AI Pro 与两档 Ultra 都可以在 Antigravity 使用 Gemini 4 Carbon。",
-    "eligibility": "Pro 免费试用一般只有 Gemini 4 Hydrogen 且额度更低，随合资格高端设备获得的 Pro 试用除外。可用模型和基础用量按 Antigravity 当前账号显示。",
+    "eligibility": "Pro 免费试用默认使用 Gemini Helium，也可选 Gemini 4 Hydrogen，额度更低，随合资格高端设备获得的 Pro 试用除外。可用模型和基础用量按 Antigravity 当前账号显示。",
     "action_label": "打开 Antigravity",
     "claim_url": "https://antigravity.google/",
     "source_url": "https://antigravity.google/pricing",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "plan_values": {
       "pro": "付费版可使用",
       "ultra-5x": "可使用",
@@ -185,23 +210,43 @@
     }
   },
   {
+    "id": "antigravity-remote-agents",
+    "title": "Antigravity 云端代理（Remote Agents）",
+    "provider": "Google Antigravity",
+    "summary": "让 Antigravity 在 Google 托管的云端环境执行任务，合上电脑也会继续。免费账号和各档会员都能使用。",
+    "eligibility": "需年满 18 岁并使用个人 Google 账号，可用额度按 Antigravity 当前账号显示。定时自动化和应用托管仅限 Pro 与 Ultra。",
+    "action_label": "打开 Antigravity 网页版",
+    "claim_url": "https://antigravity.google.com/",
+    "source_url": "https://antigravity.google/docs/remote-agents/",
+    "checked_on": "2026-12-23",
+    "steps": [
+      "用个人 Google 账号登录 Antigravity 网页版，直接输入任务，或新建项目并连接 GitHub 仓库、Google Drive 文件。",
+      "桌面版可把运行位置从 This Computer 切换到 Remote，手机版和命令行也支持。",
+      "Pro 与 Ultra 可让云端代理把网页应用发布到 Google Cloud Run。符合资格的账号可免费托管最多 10 个应用，无需信用卡，地区和账号资格以 Google Cloud 提示为准。"
+    ],
+    "independent": true,
+    "new_on": "2026-12-23",
+    "new_headline": "福利更新：云端代理、Gemini agent 与 Flow 每日点数",
+    "new_summary": "Antigravity 云端代理已向所有个人账号开放，含免费档。目录新增 Gemini agent 和 Flow 每日 50 点两项免费权益。Ultra 第三方编码工具已可查看剩余额度，并新增 Gemini Helium。以上按 2026-12-23 的 Google 官方页面核对。"
+  },
+  {
     "id": "third-party-agents",
     "title": "Ultra 第三方编码工具额度（试点）",
     "provider": "Google AI Ultra",
     "summary": "在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode、Pi 这 7 个第三方编码工具里，用 Google AI Ultra 登录即可调用 Gemini 模型。额度是单独的月度池，所有模型和工具共用。",
-    "eligibility": "仅个人 Ultra（5x 与 20x）订阅者和家庭组管理员，且为个人 @gmail.com 账号。Pro、Plus、家庭组成员、Workspace、教育、Ultra for Business 不可用。月度额度具体数字 Google 未公布，官方只称是“小额度月度池”（Logan Kilpatrick）。社区单人实测：Ultra 5x 约折合 100 美元，重推理模型几小时可耗尽，缓存命中差（未经证实，仅供参考）。通道暂无用量仪表，见底时会返回 429。",
-    "action_label": "查看官方说明",
-    "claim_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "eligibility": "仅个人 Ultra（5x 与 20x）订阅者和家庭组管理员，且为个人 @gmail.com 账号。Pro、Plus、家庭组成员、Workspace、教育、Ultra for Business 不可用。月度额度具体数字 Google 未公布，官方只称是“小额度月度池”（Logan Kilpatrick）。社区单人实测：Ultra 5x 约折合 100 美元，重推理模型几小时可耗尽，缓存命中差（未经证实，仅供参考）。支持的工具可显示剩余月度额度和各模型用量，见底时会返回 429。",
+    "action_label": "查看官方指南",
+    "claim_url": "https://aistudio.google.com/docs/google-ai-plan-in-other-apps",
     "verification_url": "https://one.google.com/ai/credits",
     "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "确认账号：个人 Ultra 订阅的 @gmail.com 账号，或家庭组管理员。Pro 与家庭组成员无此通道。",
       "打开第三方工具（如 Pi、Hermes Agent、OpenCode）的模型提供方设置，选择 Google AI Ultra plan 并用该账号登录授权。",
-      "可用模型：Gemini 4 Neon、Carbon、Hydrogen 与 Gemini 3.5 Flash-Lite，所有模型和工具共用同一个月度池。",
+      "可用模型：Gemini Helium、Neon、Carbon、Hydrogen 与 Gemini 3.5 Flash-Lite，所有模型和工具共用同一个月度池。查剩余额度可在终端工具里试 /usage 或 /status，看不到时先把工具升到最新版。",
       "额度用完后可改接 Gemini API key，或使用 Ultra 每月包含的 API 赠金。试点到 2027-01-09 结束，到期后同样需要改用 API key，除非 Google 延期。",
       "风险提示：只能走官方登录。复用 Antigravity 登录态或用非官方插件接第三方工具，违反 Antigravity 服务条款，可能永久失去该功能。这条授权仅含推理权限，不读取 Gmail、Drive、Chat、Gemini 应用对话、Cloud Billing 与 API key。",
-      "数据条款（官方指南原文）：这条通道的请求适用 Gemini API 免费服务条款，提示词、代码和模型回复可能被 Google 记录并用于改进与训练模型。商业或敏感代码请改用付费 Gemini API key。待核实（目前仅单一媒体来源）：登录态每 7 天需重新 /login、绑定本机。另外该通道不支持联网搜索、Deep Research、File Search、生图和语音合成，触发会返回 400、403 或零额度 429。"
+      "数据条款（官方指南原文）：这条通道的请求适用 Gemini API 免费服务条款，提示词、代码和模型回复可能被 Google 记录并用于改进与训练模型。商业或敏感代码请改用付费 Gemini API key。Google 要求每 7 天重新连接一次，授权绑定发起连接的那台机器，复制凭证文件到别的机器无效。该通道不支持联网搜索、Deep Research、File Search、生图和语音合成，触发会返回 400、403 或零额度 429。"
     ],
     "comparison": "第三方编码工具额度（试点）",
     "plan_values": {
@@ -212,7 +257,7 @@
     "independent_quota": true,
     "expires_on": "2027-01-09",
     "quota_note": "单独月度额度，对 Antigravity、Gemini 应用、Google AI Studio 现有额度无影响。",
-    "expiry_note": "试点期 30 天，到 2027-01-09 结束，可能延期。到期后需改接 Gemini API key 或使用 Ultra 附带的 API 赠金。",
+    "expiry_note": "试点期 30 天，到 2027-01-09 结束，Google 尚未宣布延期。到期后需改接 Gemini API key 或使用 Ultra 附带的 API 赠金。",
     "new_on": "2026-12-10",
     "table_rank": 1,
     "new_headline": "新增：Pi 等 7 个工具的 Ultra 独立额度",
@@ -228,7 +273,7 @@
     "claim_url": "https://flow.google.com/",
     "verification_url": "https://one.google.com/ai/credits",
     "source_url": "https://support.google.com/flow/answer/16526234?co=GENIE.Platform%3DDesktop&hl=en-0",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用当前账号进入 Flow，确认方案和剩余用量。",
       "在 Google One 的 AI 积分页核对余额和用量记录。"
@@ -242,6 +287,23 @@
     }
   },
   {
+    "id": "flow-daily-credits",
+    "title": "Flow 每日免费点数",
+    "provider": "Google One",
+    "summary": "每天 50 点 Google Flow 点数，不订阅也能使用，可用于生成视频。",
+    "eligibility": "需年满 18 岁，所在地区支持 Flow。订阅会员在套餐月度点数之外同样享有。当天未用完的点数作废。北京时间约 22:00 至次日 1:00 为高峰期，未订阅账号可能暂时无法生成视频。",
+    "action_label": "打开 Flow",
+    "claim_url": "https://flow.google.com/",
+    "source_url": "https://support.google.com/flow/answer/16526234?hl=en",
+    "checked_on": "2026-12-23",
+    "steps": [
+      "登录 Flow，点右上角头像查看剩余点数。",
+      "当天首次生成后，下一批 50 点在次日可用。",
+      "参考消耗：Omni Flash 1.2 生成 720p 视频每秒 3 点，10 秒为 30 点。360p 每秒 1 点。实际扣点以 Flow 提交前的提示为准。"
+    ],
+    "independent": true
+  },
+  {
     "id": "flow-low-priority",
     "title": "Flow 低优先级生成",
     "provider": "Google Flow",
@@ -250,7 +312,7 @@
     "action_label": "打开 Flow",
     "claim_url": "https://flow.google.com/",
     "source_url": "https://support.google.com/flow/answer/16526234?co=GENIE.Platform%3DDesktop&hl=en-0",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "plan_values": {
       "ultra-20x": "部分模式 0 点/次"
     }
@@ -265,7 +327,7 @@
     "claim_url": "https://flow.google.com/",
     "verification_url": "https://flow.google.com/",
     "source_url": "https://support.google.com/flow/answer/16526234?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在 Flow 用 Ultra 订阅账号打开作品，选择下载或放大时检查 4K 选项。",
       "先核对该模型的可用分辨率和预计点数。以 Gemini Omni Flash 为例，1 至 10 秒视频放大到 4K 需 50 点。"
@@ -285,7 +347,7 @@
     "claim_url": "https://www.flowmusic.app/",
     "verification_url": "https://www.flowmusic.app/",
     "source_url": "https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在 Flow Music 选择通过 Google 继续，核对邮箱。",
       "在 Google 授权页核对所请求的会员信息权限，完成后查看音乐点数。"
@@ -308,7 +370,7 @@
     "claim_url": "https://one.google.com/storage",
     "verification_url": "https://one.google.com/storage",
     "source_url": "https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "核对 Google One 右上角账号，再看总容量与已用容量。",
       "可在 Google One 查看存储管理工具。支持的移动设备可以通过 Google One 设置设备备份。"
@@ -331,10 +393,10 @@
     "claim_url": "https://gemini.google.com/",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
-      "切到对应账号，查看 Gemini 的模型与功能列表。",
-      "可在 Gemini 检查 Deep Research、Gemini Live、视频与音乐生成的可用入口，以及个人账号的模型权限和用量。Daily Brief 目前限美国。"
+      "切到对应账号，查看 Gemini 的模型与功能列表。Pro 可手动选择 Helium 和 Neon，Ultra 另可选择 Carbon。",
+      "可在 Gemini 检查 Deep Research、Gemini Live、视频与音乐生成的可用入口，以及个人账号的模型权限和用量。Daily Brief 目前限美国，正逐步并入 Gemini agent。"
     ],
     "plan_values": {
       "pro": "Pro 基础额度",
@@ -354,7 +416,7 @@
     "claim_url": "https://gemini.google.com/",
     "verification_url": "https://gemini.google.com/",
     "source_url": "https://support.google.com/gemini/answer/17094507?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在 Gemini 网页、Mac App 或手机 App 登录对应账号，查看任务入口和使用额度。",
       "在 Gemini 的任务对话中查看进度和排程。"
@@ -366,6 +428,22 @@
     }
   },
   {
+    "id": "gemini-agent",
+    "title": "Gemini agent",
+    "provider": "Gemini",
+    "summary": "在一个持续对话里交办任务，Gemini 在后台处理，并主动提醒日程冲突、航班延误等变化。目前免费。",
+    "eligibility": "限美国、加拿大、澳大利亚和韩国，逐步开放。需年满 18 岁，使用个人账号，开启 Gemini 历史记录和任务功能，并连接 Google Workspace。购物付款等部分功能仅限美国。",
+    "action_label": "打开 Gemini",
+    "claim_url": "https://gemini.google.com/",
+    "source_url": "https://support.google.com/gemini/answer/19051148?hl=en",
+    "checked_on": "2026-12-23",
+    "steps": [
+      "在 Gemini 网页、手机 App 或桌面版的侧栏打开 Agent，按提示完成一次性设置。侧栏没有这个入口，说明账号尚未开放。",
+      "发送邮件、修改日程或操作网页前，Gemini 会先请求许可。选择“始终允许”后，可随时在设置里撤销。"
+    ],
+    "independent": true
+  },
+  {
     "id": "notebook",
     "title": "Gemini Notebook",
     "provider": "Google",
@@ -375,7 +453,7 @@
     "claim_url": "https://notebook.google.com/",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://support.google.com/gemininotebook/answer/16213268?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在 Gemini Notebook 确认登录邮箱。",
       "打开设置中的使用情况，核对实际分配和剩余额度。"
@@ -398,7 +476,7 @@
     "claim_url": "https://one.google.com/settings",
     "verification_url": "https://families.google.com/",
     "source_url": "https://support.google.com/googleone/answer/9004015?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用家庭方案管理员账号打开 Google One 设置，查看家庭共享。",
       "打开家庭组页面核对成员，再逐项查看权益卡的共享规则。"
@@ -419,7 +497,7 @@
     "claim_url": "https://one.google.com/support",
     "verification_url": "https://one.google.com/support",
     "source_url": "https://support.google.com/googleone/answer/9003266?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用订阅账号打开 Google One 帮助页，选择联系支持并查看可用渠道。"
     ],
@@ -439,7 +517,7 @@
     "claim_url": "https://one.google.com/benefits",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://support.google.com/googleone/answer/9003266?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在 Google One 福利页查看该账号的可领取项目和各自的条款。",
       "在福利记录中查看已领取的项目。"
@@ -456,7 +534,7 @@
     "claim_url": "https://one.google.com/benefits",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://support.google.com/googleone/answer/14674938?co=GENIE.Platform%3DDesktop&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用订阅账号打开 Google One 福利页，查看 Google Home Premium 的激活入口及关联设备。"
     ],
@@ -476,7 +554,7 @@
     "claim_url": "https://one.google.com/benefits",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://support.google.com/googleone/answer/14674938?co=GENIE.Platform%3DDesktop&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在 Google One 福利页查看 Google Health Premium 卡，核对账号和设备后完成官方激活。"
     ],
@@ -496,7 +574,7 @@
     "claim_url": "https://aistudio.google.com/",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用订阅账号打开 AI Studio，核对模型选择器和当前额度。"
     ],
@@ -518,7 +596,7 @@
     "claim_url": "https://www.google.com/aimode",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用订阅账号进入 AI 模式，查看可选模型与功能。",
       "在美国以英语使用 Google 搜索时，可查看本地商家结果有无“让 AI 查询价格”入口，委托 Google 询问价格与可用时间。"
@@ -539,7 +617,7 @@
     "claim_url": "https://docs.google.com/",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在对应产品中登录订阅账号，查看右上角的 Gemini 入口。"
     ],
@@ -559,7 +637,7 @@
     "claim_url": "https://docs.google.com/images/create?usp=hc",
     "verification_url": "https://docs.google.com/images/create?usp=hc",
     "source_url": "https://support.google.com/docs/answer/17256710?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在电脑浏览器登录订阅账号，打开 Google Pics 查看生成和编辑工具。"
     ],
@@ -579,7 +657,7 @@
     "claim_url": "https://one.google.com/benefits",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在支持的手机应用中切换到订阅账号，查看 Live 入口。"
     ],
@@ -599,7 +677,7 @@
     "claim_url": "https://mail.google.com/",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://support.google.com/mail/answer/16845247?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用合资格账号打开电脑端 Gmail，在侧栏查看 AI Inbox。"
     ],
@@ -619,7 +697,7 @@
     "claim_url": "https://developer.android.com/studio/gemini/overview",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://developer.android.com/studio/gemini/feature-comparison",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在 Android Studio 用订阅账号登录，打开 Gemini 核对模型和用量。"
     ],
@@ -639,7 +717,7 @@
     "claim_url": "https://www.google.com/photos/about/",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在相册 App 登录同一个订阅账号，在创作入口查看 Remix 或照片转视频。"
     ],
@@ -659,7 +737,7 @@
     "claim_url": "https://earth.google.com/web/",
     "verification_url": "https://earth.google.com/web/",
     "source_url": "https://support.google.com/googleone/answer/14534406?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在 Google Earth 网页版登录订阅账号，查看 Gemini 地理分析入口。"
     ],
@@ -679,7 +757,7 @@
     "claim_url": "https://support.google.com/labs/answer/17070161?hl=en",
     "verification_url": "https://support.google.com/labs/answer/17070161?hl=en",
     "source_url": "https://support.google.com/googleone/answer/14534406?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "查看 Dreambeans 当前加入条件，再从官方说明打开候补表单。"
     ],
@@ -698,7 +776,7 @@
     "claim_url": "https://support.google.com/googleone/answer/14534406?hl=en#use-google-tv-create-hub",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://support.google.com/googleone/answer/16286513?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在支持的电视上登录订阅账号，打开 Create Hub，按屏幕提示查看可用模式与额度。"
     ],
@@ -718,7 +796,7 @@
     "claim_url": "https://labs.google/projectgenie/",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用 Ultra 订阅账号打开 Google Labs，核对项目入口是否可用。"
     ],
@@ -738,7 +816,7 @@
     "claim_url": "https://one.google.com/benefits",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://support.google.com/googleone/answer/16476748?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用 Ultra 订阅账号打开 Google One 福利页，查看是否已开放。"
     ],
@@ -756,8 +834,8 @@
     "action_label": "打开 Google Meet",
     "claim_url": "https://meet.google.com/",
     "verification_url": "https://one.google.com/benefits",
-    "source_url": "https://support.google.com/meet/answer/14754931",
-    "checked_on": "2026-12-18",
+    "source_url": "https://support.google.com/meet/answer/10459644?hl=en",
+    "checked_on": "2026-12-23",
     "steps": [
       "用订阅账号创建会议，查看主持人可用的录制和会议设置。",
       "合资格的 Pro 和 Ultra 账号也可用 Gemini 记录会议笔记。地区与语言要求见 Google Meet 帮助。"
@@ -778,7 +856,7 @@
     "claim_url": "https://calendar.google.com/",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://support.google.com/googleone/answer/12351029?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在 Google 日历选择“创建”，再打开“预约日程”查看设置。"
     ],
@@ -798,7 +876,7 @@
     "claim_url": "https://www.google.com/finance/",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用订阅账号在 Google Finance 查看 Deep Search 入口。"
     ],
@@ -818,7 +896,7 @@
     "claim_url": "https://support.google.com/chrome/answer/16821166?hl=en",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "在合资格账号的 Chrome 中打开 Gemini，核对是否出现自动浏览选项。"
     ],
@@ -838,7 +916,7 @@
     "claim_url": "https://playground.google/",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://one.google.com/intl/en/about/google-ai-plans/?gl=US&hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用订阅账号登录 Playground，查看生成入口和用量。"
     ],
@@ -858,7 +936,7 @@
     "claim_url": "https://pillowfort.google/",
     "verification_url": "https://one.google.com/benefits",
     "source_url": "https://support.google.com/googleone/answer/16286513?hl=en",
-    "checked_on": "2026-12-18",
+    "checked_on": "2026-12-23",
     "steps": [
       "用方案管理员的个人账号打开 Pillowfort，查看创作入口和可用额度。"
     ],
