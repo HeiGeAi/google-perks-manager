@@ -67,9 +67,7 @@ In addition to tiered plan perks, the built-in catalog covers:
 
 ### macOS v0.10.2 Live A100 Test
 
-On November 21, 2026, we ran the released app on an Apple silicon Mac, chose the default **Start A100 & deploy** option, and generated *Wind by the Seaside Window* with MiniMax H3 in private ComfyUI. The clip runs for 4.46 seconds at 832×480 and 24 fps, with 32 kHz stereo audio. [v0.10.2 release](https://github.com/HeiGeAi/google-perks-manager/releases/tag/v0.10.2)
-
-https://github.com/user-attachments/assets/72617256-8002-4e41-8606-453c9c4901a9
+On November 21, 2026, we ran the released app on an Apple silicon Mac, chose the default **Start A100 & deploy** option, and generated *Wind by the Seaside Window* with MiniMax H3 in private ComfyUI. The clip runs for 4.46 seconds at 832×480 and 24 fps, with 32 kHz stereo audio.
 
 | Measured Item | Result |
 |---|---|
@@ -80,13 +78,11 @@ https://github.com/user-attachments/assets/72617256-8002-4e41-8606-453c9c4901a9
 | Actual charge | **0.9161 CU**, measured from the same account's live balance before launch and after release |
 | After release | Zero running instances and 0 CU/hour. The saved audio and video decoded in full on the Mac |
 
-### App Screenshots and 35-Second Walkthrough
+### App Screenshots and Preview
 
 These are **real screenshots of the released v0.9.0 app running on an Apple silicon Mac**. The accounts, compute usage, and output files shown are demo data.
 
-https://github.com/user-attachments/assets/da51b224-ed1f-4b49-9867-86d0279f1a79
-
-[Download the original MP4 walkthrough (35 seconds, Chinese captions)](https://github.com/HeiGeAi/google-perks-manager/releases/download/v0.9.0/GooglePerksManager-demo.mp4)
+![Account, compute and project management preview](docs/media/v0.9.0/demo-preview.gif)
 
 | Google Accounts | Colab Instances and Compute |
 |---|---|

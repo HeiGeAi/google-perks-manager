@@ -67,9 +67,7 @@ Google 订阅会员（Google One / Google AI Pro / Google AI Ultra）与开发�
 
 ### v0.10.2 Mac 正式版 A100 真机实测
 
-2026-11-21，在 Apple 芯片 Mac 上点击默认的 **启动 A100 并部署**，随后在私有 ComfyUI 中用 MiniMax H3 生成带声短片《风过海窗》。样片长 4.46 秒，画幅为 832×480，帧率 24 帧/秒，带 32 kHz 双声道音轨。 [v0.10.2 正式发行](https://github.com/HeiGeAi/google-perks-manager/releases/tag/v0.10.2)
-
-https://github.com/user-attachments/assets/72617256-8002-4e41-8606-453c9c4901a9
+2026-11-21，在 Apple 芯片 Mac 上点击默认的 **启动 A100 并部署**，随后在私有 ComfyUI 中用 MiniMax H3 生成带声短片《风过海窗》。样片长 4.46 秒，画幅为 832×480，帧率 24 帧/秒，带 32 kHz 双声道音轨。
 
 | 实测项目 | 结果 |
 |---|---|
@@ -80,13 +78,11 @@ https://github.com/user-attachments/assets/72617256-8002-4e41-8606-453c9c4901a9
 | 实际扣点 | **0.9161 CU**，按开机前与释放后同一账号的实时余额差计算 |
 | 释放后复查 | 0 台实例，0 CU/小时，保存在本机的音画均可完整解码 |
 
-### 界面截图与 35 秒操作演示
+### 界面截图与操作预览
 
 以下是 **Mac 真机实拍**。画面来自 Apple 芯片 Mac 上运行的正式版 v0.9.0，账号、算力和作品均为演示数据。
 
-https://github.com/user-attachments/assets/da51b224-ed1f-4b49-9867-86d0279f1a79
-
-[下载原版演示 MP4（35 秒）](https://github.com/HeiGeAi/google-perks-manager/releases/download/v0.9.0/GooglePerksManager-demo.mp4)
+![多账号、算力和作品管理界面预览](docs/media/v0.9.0/demo-preview.gif)
 
 | 多账号管理 | Colab 实例与算力 |
 |---|---|
